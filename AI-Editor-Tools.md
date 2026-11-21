@@ -34,6 +34,8 @@ Undo와 변경 표시를 제공하며 씬을 자동 저장하지 않습니다. �
 
 [도구 소스](https://github.com/mjoon31/ham-pocha/blob/dev/Assets/02_Scripts/Editor/SaveIdSetup.cs) · [SaveId 소스](https://github.com/mjoon31/ham-pocha/blob/dev/Assets/02_Scripts/Data/SaveId.cs) · [공개 사용 안내](https://github.com/mjoon31/ham-pocha/blob/dev/Docs/Editor_Tools/SaveIdSetup.md)
 
+두 원본 파일과 사용 안내의 공개 위치, 실행에 필요한 씬 의존성은 [공개 소스와 검증 기록](Public-Source-Index)에도 정리했습니다.
+
 ## 도구를 재사용하는 절차
 
 **사용 안내 확인 → 현재 기획과 호환성 확인 → 대상·저장·Undo 범위 확인 → 실행 → 결과와 실제 게임 연결 검수** 순서로 사용합니다.

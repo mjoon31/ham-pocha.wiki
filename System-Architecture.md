@@ -46,3 +46,5 @@ flowchart TD
 공개 저장소는 승인된 연결 코드와 문서를 제공합니다. 해당 파일은 전체 Unity 프로젝트의 일부이며, 단독 실행 패키지로 제공하는 구성은 아닙니다.
 
 [공개 씬 흐름 문서](https://github.com/mjoon31/ham-pocha/blob/dev/Docs/Architecture/Scene_Flow.md) · [저장과 계정](Save-and-Account)
+
+[스크립트 연결 구조와 클래스별 책임](Script-Connections) · [첫 영업일의 호출 흐름](First-Business-Day) · [파일별 공개 여부](Public-Source-Index)

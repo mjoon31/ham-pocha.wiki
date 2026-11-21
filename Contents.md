@@ -14,6 +14,9 @@
 ## 🏗️ 개발 및 아키텍처
 
 - [시스템 아키텍처](System-Architecture)
+- [스크립트 연결 구조](Script-Connections)
+- [첫 영업일: 채집부터 결산까지](First-Business-Day)
+- [공개 소스와 검증 기록](Public-Source-Index)
 - [저장과 계정](Save-and-Account)
 
 ## 🎨 아트 및 에셋

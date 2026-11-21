@@ -21,6 +21,9 @@
 **🏗️ 개발 및 아키텍처**
 
 <a href="https://github.com/mjoon31/ham-pocha/wiki/System-Architecture"><kbd>시스템 아키텍처</kbd></a><br>
+<a href="https://github.com/mjoon31/ham-pocha/wiki/Script-Connections"><kbd>스크립트 연결 구조</kbd></a><br>
+<a href="https://github.com/mjoon31/ham-pocha/wiki/First-Business-Day"><kbd>첫 영업일: 채집부터 결산까지</kbd></a><br>
+<a href="https://github.com/mjoon31/ham-pocha/wiki/Public-Source-Index"><kbd>공개 소스와 검증 기록</kbd></a><br>
 <a href="https://github.com/mjoon31/ham-pocha/wiki/Save-and-Account"><kbd>저장과 계정</kbd></a><br>
 
 **🎨 아트 및 에셋**
