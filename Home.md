@@ -8,7 +8,7 @@
 
 Unity 2022.3.62f3 · C# · URP · Android · 싱글 플레이
 
-[🎮 게임 살펴보기](https://github.com/mjoon31/ham-pocha/wiki/Game-Overview)　[🤖 AI 협업 과정](https://github.com/mjoon31/ham-pocha/wiki/AI-Workflow)　[⚙️ 개발 자동화](https://github.com/mjoon31/ham-pocha/wiki/AI-Automation)
+[🎮 게임 살펴보기](https://github.com/mjoon31/ham-pocha/wiki/Game-Overview)　[🤖 AI 협업 과정과 주요 사례](https://github.com/mjoon31/ham-pocha/wiki/AI-Collaboration)　[⚙️ 개발 자동화](https://github.com/mjoon31/ham-pocha/wiki/AI-Automation)
 
 </div>
 

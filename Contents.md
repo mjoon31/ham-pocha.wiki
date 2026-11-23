@@ -26,6 +26,7 @@
 
 ## 🤖 AI 협업·개발 자동화
 
+- [AI 협업 과정과 주요 사례](AI-Collaboration)
 - [AI 협업과 개발 프로세스](AI-Workflow)
 - [AI 구현과 변경 관리](AI-Implementation-Management)
 - [AI와 만든 에디터 도구](AI-Editor-Tools)

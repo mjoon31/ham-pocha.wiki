@@ -33,6 +33,7 @@
 
 **🤖 AI 협업·개발 자동화**
 
+<a href="https://github.com/mjoon31/ham-pocha/wiki/AI-Collaboration"><kbd>AI 협업 과정과 주요 사례</kbd></a><br>
 <a href="https://github.com/mjoon31/ham-pocha/wiki/AI-Workflow"><kbd>AI 협업과 개발 프로세스</kbd></a><br>
 <a href="https://github.com/mjoon31/ham-pocha/wiki/AI-Implementation-Management"><kbd>AI 구현과 변경 관리</kbd></a><br>
 <a href="https://github.com/mjoon31/ham-pocha/wiki/AI-Editor-Tools"><kbd>AI와 만든 에디터 도구</kbd></a><br>
