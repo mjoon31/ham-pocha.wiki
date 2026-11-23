@@ -31,7 +31,7 @@
 <a href="https://github.com/mjoon31/ham-pocha/wiki/Art-and-UI"><kbd>아트와 UI</kbd></a><br>
 <a href="https://github.com/mjoon31/ham-pocha/wiki/Animation-and-Audio"><kbd>애니메이션과 사운드</kbd></a><br>
 
-**🤖 AI 협업·개발 자동화**
+**🤖 AI 협업과 개발 자동화**
 
 <a href="https://github.com/mjoon31/ham-pocha/wiki/AI-Collaboration"><kbd>AI 협업 과정과 주요 사례</kbd></a><br>
 <a href="https://github.com/mjoon31/ham-pocha/wiki/AI-Workflow"><kbd>AI 협업과 개발 프로세스</kbd></a><br>

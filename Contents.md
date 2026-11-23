@@ -1,4 +1,4 @@
-[🏠 홈](https://github.com/mjoon31/ham-pocha/wiki) · [📚 전체 목차](https://github.com/mjoon31/ham-pocha/wiki/Contents)
+[🏠 홈](https://github.com/mjoon31/ham-pocha/wiki) | [📚 전체 목차](https://github.com/mjoon31/ham-pocha/wiki/Contents)
 
 # 📚 프로젝트 전체 목차
 
@@ -24,7 +24,7 @@
 - [아트와 UI](Art-and-UI)
 - [애니메이션과 사운드](Animation-and-Audio)
 
-## 🤖 AI 협업·개발 자동화
+## 🤖 AI 협업과 개발 자동화
 
 - [AI 협업 과정과 주요 사례](AI-Collaboration)
 - [AI 협업과 개발 프로세스](AI-Workflow)
