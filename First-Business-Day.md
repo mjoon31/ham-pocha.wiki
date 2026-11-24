@@ -35,7 +35,7 @@
 ## 공개 구조도와 검증 기록
 
 - [첫 영업일 구조도](https://github.com/mjoon31/ham-pocha/blob/dev/Docs/Architecture/Scene_Flow.md#첫-영업일의-게임-진행)에서 지역 전환과 영업 상태를 연결하는 컴포넌트를 확인할 수 있습니다.
-- [첫 영업일 흐름과 튜토리얼 생략 검증](https://github.com/mjoon31/ham-pocha/blob/dev/Docs/Test/Logs/2026-11-23_first-day-flow.md)은 Editor에서 확인한 개점·결산·생략 조건을 기록합니다. 이 로그의 전체 플레이와 Android 터치 검증은 미실행입니다.
-- [마감과 야시장 화로 검증](https://github.com/mjoon31/ham-pocha/blob/dev/Docs/Test/Logs/2026-11-21_pocha-close-and-outdoor-queue.md)은 마감 결산과 화로 예약·재료 반환을 격리 검사한 기록입니다.
+- [첫 영업일 흐름과 튜토리얼 생략 검증](https://github.com/mjoon31/ham-pocha/blob/dev/Docs/Test/Logs/2026-11-23_first-day-flow.md)은 Editor에서 확인한 개점, 결산, 생략 조건을 기록합니다. 이 로그의 전체 플레이와 Android 터치 검증은 미실행입니다.
+- [마감과 야시장 화로 검증](https://github.com/mjoon31/ham-pocha/blob/dev/Docs/Test/Logs/2026-11-21_pocha-close-and-outdoor-queue.md)은 마감 결산과 화로 예약, 재료 반환을 격리 검사한 기록입니다.
 
 [코어 루프와 영업](Core-Loop-and-Business) | [원본, 검증 공개 현황](Public-Source-Index)
