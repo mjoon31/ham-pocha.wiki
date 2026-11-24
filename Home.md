@@ -59,6 +59,7 @@ flowchart LR
 
 ## 현재 확인할 점
 
-야시장 판매와 마감 결산은 지정한 개발 빌드의 실기기 시험에서 확인했습니다. 신규 설치 후 첫날부터 결산, 수면, 재접속까지 이어지는 전체 흐름은 제출 대상 빌드에서 확인할 예정입니다. [검증 현황](Validation-and-Status)
+야시장 판매와 마감 결산은 지정한 개발 빌드의 실기기 시험에서 확인했습니다.  
+신규 설치 후 첫날부터 결산, 수면, 재접속까지 이어지는 전체 흐름은 제출 대상 빌드에서 확인할 예정입니다. [검증 현황](Validation-and-Status)
 
 [📂 공개 저장소](https://github.com/mjoon31/ham-pocha) | [🐛 GitHub Issues](https://github.com/mjoon31/ham-pocha/issues) | [📚 전체 목차](https://github.com/mjoon31/ham-pocha/wiki/Contents)
