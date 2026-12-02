@@ -11,7 +11,7 @@
 
 ### 어느 구간을 비교했나
 
-아래는 공개한 모델 호출 로그 집계입니다. 초반과 후반의 20회는 **같은 UI 대화**에서 가져왔습니다. 기능별 대화의 100회는 각각 **대화 5개의 초반 호출을 합한 값**입니다.
+아래 표는 호출별 입력 토큰을 구간별로 더하고 호출 수로 나눈 집계입니다. 합계는 만 단위로 반올림해 표시합니다. 초반과 후반의 20회는 **같은 UI 대화**에서 가져왔습니다. 기능별 대화의 100회는 각각 **대화 5개의 초반 호출을 합한 값**입니다.
 
 | 비교 구간 | 모델 호출 수 | 입력 토큰 합계 | 호출당 평균 입력 |
 | --- | ---: | ---: | ---: |
@@ -28,7 +28,9 @@
 - **검수 대상이 다른 기능으로 바뀔 때**는 확정 기준, 변경 파일, 남은 검수 항목을 넘겼습니다. 이전 대화 전체를 새 기능의 입력으로 가져갈 필요를 줄이기 위한 결정입니다.
 - **여러 기능의 순서를 정할 때**는 총괄 대화에서 우선순위와 의존성을 조율하고 기능별 대화에서 구현과 검수를 진행했습니다.
 
-[공개한 구간별 집계와 사례 원문](https://mjoon31.github.io/mjoon31/projects/ham-pocha/#contributions) | [요청과 검수를 기록한 협업 일지](https://github.com/mjoon31/ham-pocha/blob/dev/Docs/Workflow/Collaboration_Log.md)
+공개 자료에서 확인할 수 있는 단위는 위 네 구간의 집계입니다. 개별 호출 로그, 정확한 수집 날짜와 모델명, 입력 합계의 캐시 토큰 포함 여부는 공개 기록으로 확인할 수 없습니다. 캐시 할인이나 출력 토큰을 반영한 비용으로 비교하지 않습니다.
+
+[요청과 검수를 기록한 협업 일지](https://github.com/mjoon31/ham-pocha/blob/main/Docs/Workflow/Collaboration_Log.md)는 역할 분담의 운영 기록입니다.
 
 ## 역할을 먼저 나누기
 
@@ -73,7 +75,7 @@ flowchart TD
 
 초기 공개 동기화에서 AI는 별도의 공개 소개 문서와 메시지를 만드는 안으로 해석했습니다. 개발자는 원본 작업의 기여, 판단, 실패 기록을 유지하고 제한 자료만 제외하는 방식으로 바로잡았습니다. AI는 초안을 폐기하고 원본 기록을 보존하는 동기화로 수정했습니다.
 
-[공개 협업 기록](https://github.com/mjoon31/ham-pocha/blob/dev/Docs/Workflow/Collaboration_Log.md) | [개발 흐름 원문](https://github.com/mjoon31/ham-pocha/blob/dev/Docs/Workflow/Development_Flow.md) | [조사 범위 수정 기록](https://github.com/mjoon31/ham-pocha/blob/dev/Docs/Issue_Records/Records/IR-20261105-002_mobile-concept-research.md)
+[공개 협업 기록](https://github.com/mjoon31/ham-pocha/blob/main/Docs/Workflow/Collaboration_Log.md) | [개발 흐름 원문](https://github.com/mjoon31/ham-pocha/blob/main/Docs/Workflow/Development_Flow.md) | [조사 범위 수정 기록](https://github.com/mjoon31/ham-pocha/blob/main/Docs/Issue_Records/Records/IR-20261105-002_mobile-concept-research.md)
 
 
 다음 문서 | [AI 구현과 변경 관리](https://github.com/mjoon31/ham-pocha/wiki/AI-Implementation-Management)

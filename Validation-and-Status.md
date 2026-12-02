@@ -4,20 +4,20 @@
 
 > 진행 현황
 
-출시 준비 중 | 공개 Android 검수 기록 2026.11.23~11.24 | code37 야시장 임시 해금, code47 업데이트와 앱 진입
+2026.12.02 기준 | 출시 준비 중 | 비공개 테스트 피드백 반영
 ## 결과를 읽는 방법
 
-아래는 기존 개발 기록의 요약입니다. 이번 위키 작성에서 게임 검사나 Android 빌드를 새로 실행하지 않았습니다. **실행자, 날짜, 환경, 검사 대상을 함께 읽어야 하며, 특정 검사 통과를 전체 게임 완료로 확대하지 않습니다.**
+각 행의 날짜와 빌드는 그때 검사한 범위를 가리킵니다. 12월 Editor 결과와 11월 Android 관찰은 실행 환경이 다릅니다.
 
-## 최근 작업본의 검사
+## 11월 작업본의 검사
 
 <table>
-<thead><tr><th>기록일</th><th>대상, 환경</th><th>기록된 결과</th><th>남은 범위</th></tr></thead>
+<thead><tr><th width="110">기록일</th><th>대상, 환경</th><th>기록된 결과</th><th>남은 범위</th><th>근거</th></tr></thead>
 <tbody>
-<tr><td>11월 19일</td><td>AI, 저장 복원<br>격리 EditMode와 씬 객체</td><td>8개 검사 PASS<br>테이블 16개 메모리 캡처, 복원 PASS</td><td>실제 계정 계속하기, 최신 Android</td></tr>
-<tr><td>11월 20일</td><td>AI, 시간, 세션 코드<br>격리 컴파일, 합성 데이터</td><td>후속 회차에서 시간, 세션 29개 PASS<br>음식 정리, 손실 규칙 13개 PASS</td><td>실제 주민, 야간 숲, 수면, 결산 연동</td></tr>
-<tr><td>11월 21일</td><td>AI, 야외 해금, 주민 일정</td><td>별도 C# 컴파일 PASS<br>Lv.5, 5,000골드 에셋 정적 확인 PASS</td><td>구매 경계, 기존 저장, 실제 귀가, 외출</td></tr>
-<tr><td>11월 21일</td><td>AI, 미니맵<br>Unity EditMode 프리뷰</td><td>지역별 렌더, 표시, 참조 검사 PASS</td><td>정상 플레이, 터치, 화면비, 장시간 성능</td></tr>
+<tr><td nowrap width="110">11월&nbsp;19일</td><td>AI, 저장 복원<br>격리 EditMode와 씬 객체</td><td>8개 검사 PASS<br>테이블 16개 메모리 캡처, 복원 PASS</td><td>실제 계정 계속하기, 최신 Android</td><td><a href="https://github.com/mjoon31/ham-pocha/issues/16">#16 비활성 테이블 복원</a>, <a href="https://github.com/mjoon31/ham-pocha/wiki/AI-Feedback-Cases">8개 검사와 16개 테이블 요약</a></td></tr>
+<tr><td nowrap width="110">11월&nbsp;20일</td><td>AI, 시간, 세션 코드<br>격리 컴파일, 합성 데이터</td><td>후속 회차에서 시간, 세션 29개 PASS<br>음식 정리, 손실 규칙 13개 PASS</td><td>실제 주민, 야간 숲, 수면, 결산 연동</td><td><a href="https://github.com/mjoon31/ham-pocha/blob/main/Docs/Test/Logs/2026-11-20_daily-gameplay.md">시간, 세션 합성 검사</a></td></tr>
+<tr><td nowrap width="110">11월&nbsp;21일</td><td>AI, 야외 해금, 주민 일정</td><td>별도 C# 컴파일 PASS<br>Lv.5, 5,000골드 에셋 정적 확인 PASS</td><td>구매 경계, 기존 저장, 실제 귀가, 외출</td><td><a href="https://github.com/mjoon31/ham-pocha/issues/16">#16 야외 해금 후속</a> (당시 일정 컴파일 로그 비공개)</td></tr>
+<tr><td nowrap width="110">11월&nbsp;21일</td><td>AI, 미니맵<br>Unity EditMode 프리뷰</td><td>지역별 렌더, 표시, 참조 검사 PASS</td><td>정상 플레이, 터치, 화면비, 장시간 성능</td><td><a href="https://github.com/mjoon31/ham-pocha/wiki/Validation-and-Status/d1e2a4f208e2fc27f57026e41fdf9fae1bd3e162">11월 검수 요약</a>, 당시 EditMode 원본 비공개</td></tr>
 </tbody>
 </table>
 
@@ -27,12 +27,22 @@
 
 ## 11월 23~24일 Android 검증 범위
 
-| 빌드 | 확인한 범위 |
-| --- | --- |
-| 0.7.0 / code37 | Galaxy S22의 임시 콘텐츠 시험에서 야시장 꼬치 조리, 구매와 마감 결산을 확인했습니다. |
-| 0.7.0 / code47 | Galaxy S26 Ultra에서 개발 빌드 업데이트와 앱 진입을 확인했습니다. |
+<table>
+<thead><tr><th width="148">빌드</th><th>확인한 범위</th><th>근거</th></tr></thead>
+<tbody>
+<tr><td nowrap width="148">0.7.0&nbsp;/&nbsp;code37</td><td>Galaxy S22의 임시 콘텐츠 시험에서 야시장 꼬치 조리, 구매와 마감 결산을 확인했습니다.</td><td><a href="https://github.com/mjoon31/ham-pocha/wiki/Validation-and-Status/d1e2a4f208e2fc27f57026e41fdf9fae1bd3e162">11월 Android 검수 요약</a>, code37 개별 로그 비공개</td></tr>
+<tr><td nowrap width="148">0.7.0&nbsp;/&nbsp;code47</td><td>Galaxy S26 Ultra에서 개발 빌드 업데이트와 앱 진입을 확인했습니다.</td><td><a href="https://github.com/mjoon31/ham-pocha/wiki/Validation-and-Status/d1e2a4f208e2fc27f57026e41fdf9fae1bd3e162">11월 Android 검수 요약</a>, code47 개별 로그 비공개</td></tr>
+</tbody>
+</table>
 
 code37의 야시장 시험은 임시 해금을 사용했습니다. 정상 진행에서 메뉴와 화로를 해금하기까지의 속도, 최신 빌드에서 첫날부터 결산과 재접속까지의 전체 흐름은 별도로 확인할 예정입니다.
+
+## 12월 2일 공개된 후속 검사
+
+| 환경 | 대상과 확인 결과 | 남은 범위 | 근거 |
+| --- | --- | --- | --- |
+| Unity Editor, 합성 저장 | 수급과 성장 경계, 피로, v19/v20 저장 호환 검사 통과 | 장기 Play, 실계정, 광고 SDK, Android | [밸런스 검수 #20](https://github.com/mjoon31/ham-pocha/issues/20) |
+| Unity Editor, Roslyn | 전처리 4개 구성 비교, 재컴파일과 도메인 리로드, Console 오류 0건 | 실제 도구 조작, Play, Android | [코드 정리 검사 #21](https://github.com/mjoon31/ham-pocha/issues/21) |
 
 ## 이전 개발자 검수 이력
 

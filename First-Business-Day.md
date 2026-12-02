@@ -17,14 +17,17 @@
 </tr>
 </table>
 
-| 순서 | 플레이어 행동 | 코드 연결과 확인할 결과 |
-| --- | --- | --- |
-| 1. 첫 안내 | 집에서 출발해 포차와 숲 입구로 이동 | [MainSceneLoader](https://github.com/mjoon31/ham-pocha/blob/dev/Assets/02_Scripts/Core/MainSceneLoader.cs)가 첫 지역을 준비하면 [TutorialUi](https://github.com/mjoon31/ham-pocha/blob/dev/Assets/02_Scripts/UI/Tutorial/TutorialUi.cs)가 실제 이동과 목표 달성을 확인합니다. |
-| 2. 채집 | 당근을 캐고 크루상을 사냥해 빵을 획득 | [HarvestTarget](https://github.com/mjoon31/ham-pocha/blob/dev/Assets/02_Scripts/Gameplay/Exploration/HarvestTarget.cs)이 획득을 판정하고 [Inventory](https://github.com/mjoon31/ham-pocha/blob/dev/Assets/02_Scripts/Gameplay/Inventory/Inventory.cs)에 넣습니다. 같은 채집 지점에서 보상이 반복되지 않는지 확인합니다. |
-| 3. 입고 | 포차 냉장고의 일괄 입고 선택 | [PochaKitchen](https://github.com/mjoon31/ham-pocha/blob/dev/Assets/02_Scripts/Gameplay/Business/PochaKitchen.cs) → [KitchenStock.DepositBag](https://github.com/mjoon31/ham-pocha/blob/dev/Assets/02_Scripts/Gameplay/Business/KitchenStock.cs) → [Inventory.DepositAll](https://github.com/mjoon31/ham-pocha/blob/dev/Assets/02_Scripts/Gameplay/Inventory/Inventory.cs). 입고 수량과 가방, 냉장고 합계가 맞는지 확인합니다. |
-| 4. 개점 | 포차 입장 후 모니터에서 개점 확인 | [GameSessionState](https://github.com/mjoon31/ham-pocha/blob/dev/Assets/02_Scripts/Gameplay/Session/GameSessionState.cs)가 개점 시간과 당일 개점 여부, 재고를 확인합니다. 피로를 지불하면 영업 시작 상태로 전환합니다. |
-| 5. 조리, 서빙 | 주문을 받고 재료를 하나씩 넣어 조리한 뒤 한 접시 전달 | [PochaKitchen](https://github.com/mjoon31/ham-pocha/blob/dev/Assets/02_Scripts/Gameplay/Business/PochaKitchen.cs)이 주문과 조작을 연결하고, [KitchenStock](https://github.com/mjoon31/ham-pocha/blob/dev/Assets/02_Scripts/Gameplay/Business/KitchenStock.cs)은 음식의 위치와 남은 조리 시간을 관리합니다. 정상 판매 결과는 [CookingStation](https://github.com/mjoon31/ham-pocha/blob/dev/Assets/02_Scripts/Gameplay/Business/CookingStation.cs)에서 반영합니다. |
-| 6. 마감과 취침 | 자정에 남은 주문을 마치고 결산한 뒤 집에서 취침 | [WorldClock](https://github.com/mjoon31/ham-pocha/blob/dev/Assets/02_Scripts/Core/Time/WorldClock.cs) → [GameSessionState](https://github.com/mjoon31/ham-pocha/blob/dev/Assets/02_Scripts/Gameplay/Session/GameSessionState.cs) → [CookingStation](https://github.com/mjoon31/ham-pocha/blob/dev/Assets/02_Scripts/Gameplay/Business/CookingStation.cs) 순으로 신규 접수 종료와 결산을 처리합니다. 취침 완료 뒤 06:00에 새 영업일을 시작합니다. |
+<table>
+<thead><tr><th width="148">순서</th><th>플레이어 행동</th><th>코드 연결과 확인할 결과</th></tr></thead>
+<tbody>
+<tr><td nowrap width="148">1.&nbsp;첫&nbsp;안내</td><td>집에서 출발해 포차와 숲 입구로 이동</td><td><a href="https://github.com/mjoon31/ham-pocha/blob/dev/Assets/02_Scripts/Core/MainSceneLoader.cs">MainSceneLoader</a>가 첫 지역을 준비하면 <a href="https://github.com/mjoon31/ham-pocha/blob/dev/Assets/02_Scripts/UI/Tutorial/TutorialUi.cs">TutorialUi</a>가 실제 이동과 목표 달성을 확인합니다.</td></tr>
+<tr><td nowrap width="148">2.&nbsp;채집</td><td>당근을 캐고 크루상을 사냥해 빵을 획득</td><td><a href="https://github.com/mjoon31/ham-pocha/blob/dev/Assets/02_Scripts/Gameplay/Exploration/HarvestTarget.cs">HarvestTarget</a>이 획득을 판정하고 <a href="https://github.com/mjoon31/ham-pocha/blob/dev/Assets/02_Scripts/Gameplay/Inventory/Inventory.cs">Inventory</a>에 넣습니다. 같은 채집 지점에서 보상이 반복되지 않는지 확인합니다.</td></tr>
+<tr><td nowrap width="148">3.&nbsp;입고</td><td>포차 냉장고의 일괄 입고 선택</td><td><a href="https://github.com/mjoon31/ham-pocha/blob/dev/Assets/02_Scripts/Gameplay/Business/PochaKitchen.cs">PochaKitchen</a> → <a href="https://github.com/mjoon31/ham-pocha/blob/dev/Assets/02_Scripts/Gameplay/Business/KitchenStock.cs">KitchenStock.DepositBag</a> → <a href="https://github.com/mjoon31/ham-pocha/blob/dev/Assets/02_Scripts/Gameplay/Inventory/Inventory.cs">Inventory.DepositAll</a>. 입고 수량과 가방, 냉장고 합계가 맞는지 확인합니다.</td></tr>
+<tr><td nowrap width="148">4.&nbsp;개점</td><td>포차 입장 후 모니터에서 개점 확인</td><td><a href="https://github.com/mjoon31/ham-pocha/blob/dev/Assets/02_Scripts/Gameplay/Session/GameSessionState.cs">GameSessionState</a>가 개점 시간과 당일 개점 여부, 재고를 확인합니다. 피로를 지불하면 영업 시작 상태로 전환합니다.</td></tr>
+<tr><td nowrap width="148">5.&nbsp;조리,&nbsp;서빙</td><td>주문을 받고 재료를 하나씩 넣어 조리한 뒤 한 접시 전달</td><td><a href="https://github.com/mjoon31/ham-pocha/blob/dev/Assets/02_Scripts/Gameplay/Business/PochaKitchen.cs">PochaKitchen</a>이 주문과 조작을 연결하고, <a href="https://github.com/mjoon31/ham-pocha/blob/dev/Assets/02_Scripts/Gameplay/Business/KitchenStock.cs">KitchenStock</a>은 음식의 위치와 남은 조리 시간을 관리합니다. 정상 판매 결과는 <a href="https://github.com/mjoon31/ham-pocha/blob/dev/Assets/02_Scripts/Gameplay/Business/CookingStation.cs">CookingStation</a>에서 반영합니다.</td></tr>
+<tr><td nowrap width="148">6.&nbsp;마감과&nbsp;취침</td><td>자정에 남은 주문을 마치고 결산한 뒤 집에서 취침</td><td><a href="https://github.com/mjoon31/ham-pocha/blob/dev/Assets/02_Scripts/Core/Time/WorldClock.cs">WorldClock</a> → <a href="https://github.com/mjoon31/ham-pocha/blob/dev/Assets/02_Scripts/Gameplay/Session/GameSessionState.cs">GameSessionState</a> → <a href="https://github.com/mjoon31/ham-pocha/blob/dev/Assets/02_Scripts/Gameplay/Business/CookingStation.cs">CookingStation</a> 순으로 신규 접수 종료와 결산을 처리합니다. 취침 완료 뒤 06:00에 새 영업일을 시작합니다.</td></tr>
+</tbody>
+</table>
 
 ## 경계에서 확인한 결과
 

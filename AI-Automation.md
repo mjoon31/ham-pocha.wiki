@@ -57,7 +57,7 @@ flowchart TD
 
 [당시 검사 기록](https://github.com/mjoon31/ham-pocha/blob/dev/Docs/Test/Logs/2026-11-06_public-sync.md) | [요청, 수정, 실패 이력](https://github.com/mjoon31/ham-pocha/blob/dev/Docs/Issue_Records/Records/IR-20261106-003_public-sync.md)
 
-이 페이지는 현재 구현과 기록을 소개합니다. 이번 위키 작성에서 자동화 테스트, 원격 워크플로를 새로 실행한 것은 아닙니다.
+위 수치는 2026.11.06 공개 동기화 검사 기록에 해당합니다. 최신 빌드의 게임 플레이 검증은 [검증 현황](Validation-and-Status)에서 확인할 수 있습니다.
 
 
 다음 문서 | [AI 피드백과 수정 사례](https://github.com/mjoon31/ham-pocha/wiki/AI-Feedback-Cases)
