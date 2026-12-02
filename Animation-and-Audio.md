@@ -1,20 +1,21 @@
-[🏠 홈](https://github.com/mjoon31/ham-pocha/wiki) | [📚 전체 목차](https://github.com/mjoon31/ham-pocha/wiki/Contents)
+[홈](https://github.com/mjoon31/ham-pocha/wiki/Home) | [전체 목차](https://github.com/mjoon31/ham-pocha/wiki/Contents)
 
-# 🎞️ 애니메이션과 사운드
+# 애니메이션과 사운드
 
-> **아트 및 에셋** | Ham Pocha Wiki
+> 아트 및 에셋
 
+이동과 조리 동작이 바뀌는 순간을 애니메이션과 소리로 전달합니다.
 ## 캐릭터의 동작
 
 걷기, 달리기, 주민의 이동, 식사, 대기, 짜증, 숲 몬스터의 이동, 공격 예고, 피격 표현을 상황별로 연결합니다. 캐릭터 크기와 야외 테이블 착석 위치를 함께 조정해 몸체, 의자, 음식의 위치가 맞도록 합니다.
 
-<table width="100%">
-<thead><tr><th width="150">표&#8288;현</th><th width="350">주&#8288;요 구&#8288;성</th><th width="380">검&#8288;수 내&#8288;용</th></tr></thead>
+<table>
+<thead><tr><th>표현</th><th>주요 구성</th><th>검수 내용</th></tr></thead>
 <tbody>
-<tr><td>이&#8288;동, 포&#8288;즈</td><td>PoseMotion, RunDust</td><td>걷&#8288;기, 달&#8288;리&#8288;기&#8288;의 속&#8288;도&#8288;와 발 움&#8288;직&#8288;임, 이&#8288;동 먼&#8288;지</td></tr>
-<tr><td>주&#8288;민 반&#8288;응</td><td>NpcMotor, AngryFur</td><td>이&#8288;동, 대&#8288;기, 짜&#8288;증&#8288;과 영&#8288;업 상&#8288;태&#8288;의 연&#8288;결</td></tr>
-<tr><td>전&#8288;투 표&#8288;현</td><td>MonsterMotion,<br>MonsterAttackWarning, HitFlash</td><td>야&#8288;간 공&#8288;격 예&#8288;고&#8288;와 피&#8288;격 피&#8288;드&#8288;백</td></tr>
-<tr><td>보&#8288;조 움&#8288;직&#8288;임</td><td>CoatMotion</td><td>이&#8288;동 중 부&#8288;가 동&#8288;작&#8288;의 과&#8288;장 정&#8288;도</td></tr>
+<tr><td>이동, 포즈</td><td>PoseMotion, RunDust</td><td>걷기, 달리기의 속도와 발 움직임, 이동 먼지</td></tr>
+<tr><td>주민 반응</td><td>NpcMotor, AngryFur</td><td>이동, 대기, 짜증과 영업 상태의 연결</td></tr>
+<tr><td>전투 표현</td><td>MonsterMotion,<br>MonsterAttackWarning, HitFlash</td><td>야간 공격 예고와 피격 피드백</td></tr>
+<tr><td>보조 움직임</td><td>CoatMotion</td><td>이동 중 부가 동작의 과장 정도</td></tr>
 </tbody>
 </table>
 
@@ -31,3 +32,8 @@ AnimationPreview 씬의 PosePreview에서 햄스터와 숲 몬스터 4종의 동
 11월 21일 현재 최신 전체 동선의 BGM, 효과음과 Android 복귀 동작은 통합 검증이 남아 있습니다.
 
 [AI 에디터 도구](AI-Editor-Tools) | [남은 개발과 통합 검증](Remaining-Work)
+
+
+[플레이 영상에서 동작 확인](https://mjoon31.github.io/mjoon31/projects/ham-pocha/#gameplay)
+
+다음 문서 | [전체 목차](https://github.com/mjoon31/ham-pocha/wiki/Contents)

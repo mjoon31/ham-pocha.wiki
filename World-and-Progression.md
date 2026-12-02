@@ -1,9 +1,10 @@
-[🏠 홈](https://github.com/mjoon31/ham-pocha/wiki) | [📚 전체 목차](https://github.com/mjoon31/ham-pocha/wiki/Contents)
+[홈](https://github.com/mjoon31/ham-pocha/wiki/Home) | [전체 목차](https://github.com/mjoon31/ham-pocha/wiki/Contents)
 
-# 🗺️ 월드와 성장
+# 월드와 성장
 
-> **게임 기획** | Ham Pocha Wiki
+> 게임 기획
 
+계절 숲의 재료와 메뉴 해금이 다음 탐험의 목적을 만듭니다.
 ## 마을과 생활
 
 마을은 포차 거리, 중앙 연못 공원, 주민 주거 공간과 숲으로 이어지는 길로 구성합니다. 집은 수면, 회복과 가구 배치 공간입니다. 성인 주민은 영업 손님으로 순환하며, 아이 주민은 생활 행동에 참여합니다.
@@ -12,8 +13,8 @@
 
 ## 계절 숲과 재료
 
-<table width="100%">
-<thead><tr><th width="90">지&#8288;역</th><th width="100">분&#8288;위&#8288;기</th><th width="380">주&#8288;요 수&#8288;급</th><th width="310">개&#8288;방</th></tr></thead>
+<table>
+<thead><tr><th>지역</th><th>분위기</th><th>주요 수급</th><th>개방</th></tr></thead>
 <tbody>
 <tr><td>숲 1</td><td>봄</td><td>당근, 빵</td><td>처음부터 개방</td></tr>
 <tr><td>숲 2</td><td>여름</td><td>토마토, 버섯, 고기</td><td>토마토 빵피자 해금</td></tr>
@@ -35,3 +36,6 @@
 가구 창고는 보관, 슬롯 정리, 다시 배치를 지원합니다. 식탁 위 꽃병은 식탁과의 관계를 유지하며, 수면용 침대는 폐기할 수 없습니다. 벽 마감은 보이는 두 벽에 함께 적용하고 확정 전에 미리보기와 취소를 제공합니다.
 
 [메뉴와 데이터](Content-and-Balance) | [남은 개발](Remaining-Work)
+
+
+다음 문서 | [메뉴와 데이터](https://github.com/mjoon31/ham-pocha/wiki/Content-and-Balance)

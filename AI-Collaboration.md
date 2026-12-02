@@ -1,3 +1,5 @@
+[홈](https://github.com/mjoon31/ham-pocha/wiki/Home) | [전체 목차](https://github.com/mjoon31/ham-pocha/wiki/Contents)
+
 # AI 협업 과정과 주요 사례
 
 햄포차를 1인 개발하면서 게임의 방향과 우선순위, 기능별 완료 기준은 제가 정했습니다. AI에는 대안 비교, 구현, 반복 작업의 도구화와 검사를 맡겼습니다. 이슈 기록에는 제가 선택한 처리 방향과 실제 변경, 검수 결과를 함께 남겼습니다.
@@ -36,3 +38,6 @@ Unity 격리 검사에서 **유효한 새 규칙 3개만 저장**, **재실행 �
 ---
 
 [햄포차 상세페이지와 플레이 영상](https://mjoon31.github.io/mjoon31/projects/ham-pocha/) | [공개 저장소](https://github.com/mjoon31/ham-pocha)
+
+
+다음 문서 | [AI 협업과 개발 프로세스](https://github.com/mjoon31/ham-pocha/wiki/AI-Workflow)

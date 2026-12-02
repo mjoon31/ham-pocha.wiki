@@ -1,9 +1,10 @@
-[🏠 홈](https://github.com/mjoon31/ham-pocha/wiki) | [📚 전체 목차](https://github.com/mjoon31/ham-pocha/wiki/Contents)
+[홈](https://github.com/mjoon31/ham-pocha/wiki/Home) | [전체 목차](https://github.com/mjoon31/ham-pocha/wiki/Contents)
 
-# 🧭 AI 구현과 변경 관리
+# AI 구현과 변경 관리
 
-> **AI 협업과 개발 자동화** | Ham Pocha Wiki
+> AI 협업과 개발 자동화
 
+기능을 요청할 때 유지해야 할 동작과 완료 조건을 명시하고 변경 결과를 검수합니다.
 ## AI에 맡기는 작업을 구체화하기
 
 작업 입력에는 원하는 결과와 현재 증상, 이미 확정한 규칙, 수정 대상, 실행할 검사를 포함합니다. AI는 기존 구현과 변경 중인 파일을 먼저 확인하고 작은 범위로 수정합니다. 게임 방향을 바꾸는 새 기능과 단순 구현 세부를 구분해 관리합니다.
@@ -14,14 +15,14 @@
 
 커밋은 변경 내용과 함께 **요청, 제안, 개발자 판단, 개발자 직접 작업, 실제 수정, AI 작업, 검증, 후속**을 남깁니다. Git 계정의 작성자와 실제 작업 기여는 별도로 설명합니다.
 
-<table width="100%">
-<thead><tr><th width="200">표&#8288;기</th><th width="680">의&#8288;미</th></tr></thead>
+<table>
+<thead><tr><th>표기</th><th>의미</th></tr></thead>
 <tbody>
-<tr><td>[ai]</td><td>AI가 제&#8288;안, 수&#8288;행&#8288;한 작&#8288;업</td></tr>
-<tr><td>[directed]</td><td>개&#8288;발&#8288;자 지&#8288;시&#8288;에 따&#8288;라 AI가 수&#8288;행&#8288;한 작&#8288;업</td></tr>
-<tr><td>[manual]</td><td>개&#8288;발&#8288;자&#8288;가 직&#8288;접 수&#8288;행&#8288;한 작&#8288;업</td></tr>
-<tr><td>[mixed]</td><td>개&#8288;발&#8288;자&#8288;와 AI가 함&#8288;께 수&#8288;행&#8288;한 작&#8288;업</td></tr>
-<tr><td>[review]</td><td>검&#8288;토, 검&#8288;수 성&#8288;격&#8288;의 작&#8288;업</td></tr>
+<tr><td>[ai]</td><td>AI가 제안, 수행한 작업</td></tr>
+<tr><td>[directed]</td><td>개발자 지시에 따라 AI가 수행한 작업</td></tr>
+<tr><td>[manual]</td><td>개발자가 직접 수행한 작업</td></tr>
+<tr><td>[mixed]</td><td>개발자와 AI가 함께 수행한 작업</td></tr>
+<tr><td>[review]</td><td>검토, 검수 성격의 작업</td></tr>
 </tbody>
 </table>
 
@@ -42,3 +43,6 @@
 정적 확인, 격리 C# 검사, Unity EditMode, 실제 플레이, Android 실기기를 구분합니다. AI가 통과한 검사를 보고해도 개발자 최종 수락을 대신 기록하지 않습니다.
 
 [공개 커밋 양식](https://github.com/mjoon31/ham-pocha/blob/dev/Docs/Git/Commit_Template.md) | [개발 기록 규칙](https://github.com/mjoon31/ham-pocha/blob/dev/Docs/Rules/Development_Records_Rules.md) | [이슈 기록 구조](https://github.com/mjoon31/ham-pocha/blob/dev/Docs/Issue_Records/README.md)
+
+
+다음 문서 | [AI와 만든 에디터 도구](https://github.com/mjoon31/ham-pocha/wiki/AI-Editor-Tools)

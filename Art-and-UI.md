@@ -1,9 +1,10 @@
-[🏠 홈](https://github.com/mjoon31/ham-pocha/wiki) | [📚 전체 목차](https://github.com/mjoon31/ham-pocha/wiki/Contents)
+[홈](https://github.com/mjoon31/ham-pocha/wiki/Home) | [전체 목차](https://github.com/mjoon31/ham-pocha/wiki/Contents)
 
-# 🎨 아트와 UI
+# 아트와 UI
 
-> **아트 및 조작** | Ham Pocha Wiki
+> 아트 및 에셋
 
+계절 숲의 색, 조리 대상과 영업 HUD가 작은 화면에서 어떤 정보를 전달하는지 살펴봅니다.
 ## 시각 방향
 
 2등신 햄스터, 낮은 폴리곤의 소품과 음식, URP 기반 카툰 명암으로 마을과 포차의 분위기를 맞춥니다. 계절 숲은 수관, 풀, 바닥의 색으로 구분하고, 재료, 음식은 월드 프리팹과 UI 아이콘의 연결을 함께 관리합니다.
@@ -32,3 +33,10 @@
 ToonPropBuilder로 팔레트, 카툰 명암을 적용하고, PrefabPlacement로 격자 배치와 형상 미리보기를 사용합니다. PlacementRegistration은 점유 칸, 바닥 기준점 등록을 보조합니다. 도구의 자동 결과도 실제 외형, 충돌, 보행과 함께 검토합니다.
 
 [AI 에디터 도구](AI-Editor-Tools) | [월드 관련 이슈](https://github.com/mjoon31/ham-pocha/issues/15)
+
+
+![주문과 조리대가 보이는 햄포차 화면](https://mjoon31.github.io/mjoon31/assets/media/ham-pocha/02-cook-to-order.png)
+
+조리대와 주문 표시가 한 화면에 담긴 기존 소개 이미지입니다.
+
+다음 문서 | [애니메이션과 사운드](https://github.com/mjoon31/ham-pocha/wiki/Animation-and-Audio)

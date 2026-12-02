@@ -1,10 +1,11 @@
-[🏠 홈](https://github.com/mjoon31/ham-pocha/wiki) | [📚 전체 목차](Contents) | [🏗️ 시스템 아키텍처](System-Architecture)
+[홈](https://github.com/mjoon31/ham-pocha/wiki/Home) | [전체 목차](https://github.com/mjoon31/ham-pocha/wiki/Contents)
 
 # 스크립트 연결 구조
 
 햄포차는 Main에 공통 상태를 유지하고, 집, 마을, 숲의 지역 씬을 필요할 때 연결합니다. 아래는 시작과 첫 영업일에서 주요 클래스가 만나는 지점입니다. 코드별 공개 상태는 [공개 소스와 검증 기록](Public-Source-Index)에서 확인할 수 있습니다.
 
 ~~~mermaid
+%%{init: {"flowchart": {"htmlLabels": false, "wrappingWidth": 340}}}%%
 flowchart TD
     Boot["MainSceneLoader<br/>시작 연결"] --> Router["지역 전환 로더"]
     Router --> Region["SceneRegion<br/>지역과 도착점"]
@@ -42,3 +43,6 @@ flowchart TD
 | `CookingStation` | 정상 판매 보상과 판매, 오배송, 미제공 집계를 기록하고 해당 영업일의 결산을 확정합니다. |
 
 [첫 영업일 따라가기](First-Business-Day) | [공개 씬 흐름 문서](https://github.com/mjoon31/ham-pocha/blob/dev/Docs/Architecture/Scene_Flow.md)
+
+
+다음 문서 | [첫 영업일: 채집부터 결산까지](https://github.com/mjoon31/ham-pocha/wiki/First-Business-Day)

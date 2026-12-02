@@ -1,35 +1,37 @@
-[🏠 홈](https://github.com/mjoon31/ham-pocha/wiki) | [📚 전체 목차](https://github.com/mjoon31/ham-pocha/wiki/Contents)
+[홈](https://github.com/mjoon31/ham-pocha/wiki/Home) | [전체 목차](https://github.com/mjoon31/ham-pocha/wiki/Contents)
 
-# 🏗️ 시스템 아키텍처
+# 시스템 아키텍처
 
-> **개발 및 아키텍처** | Ham Pocha Wiki
+> 개발 및 아키텍처
 
+포차를 나간 동안에도 조리와 손님 행동이 이어져야 합니다. 공통 상태를 Main에 남기고 지역을 별도 씬으로 관리합니다.
 ## 시작과 지역 전환
 
 Title의 준비, 로그인, Main의 공통 시스템, 각 지역의 플레이 공간을 나눕니다. Main을 유지한 채 지역 씬을 추가 로드하고, 지역 식별과 도착점은 SceneRegion에서 제공합니다.
 
 ~~~mermaid
+%%{init: {"flowchart": {"htmlLabels": false, "wrappingWidth": 340}}}%%
 flowchart TD
-    A["Title, 준비와 로그인"] --> B["시작 로딩"]
-    B --> C["Main, 공통 시스템"]
-    C --> D["시작 연결과 저장 복원 요청"]
+    A["Title<br/>준비와 로그인"] --> B["시작 로딩"]
+    B --> C["Main<br/>공통 시스템"]
+    C --> D["시작 연결과<br/>저장 복원 요청"]
     D --> E["지역 로더"]
-    E --> F["Home, Village, Forest 01~04"]
+    E --> F["Home, Village,<br/>Forest 01~04"]
     E --> G["암전과 입력 차단"]
-    F --> H["Village와 PochaInterior 동시 영업"]
+    F --> H["Village와 PochaInterior<br/>동시 영업"]
 ~~~
 
 ## 책임 분리
 
-<table width="100%">
-<thead><tr><th width="150">영&#8288;역</th><th width="340">주&#8288;요 구&#8288;성</th><th width="390">책&#8288;임</th></tr></thead>
+<table>
+<thead><tr><th>영역</th><th>주요 구성</th><th>책임</th></tr></thead>
 <tbody>
-<tr><td>시&#8288;작, 지&#8288;역</td><td>MainSceneLoader, SceneRegion,<br>SceneLoadManager</td><td>최&#8288;초 연&#8288;결, 지&#8288;역, 도&#8288;착&#8288;점 조&#8288;회, 전&#8288;환 진&#8288;행</td></tr>
-<tr><td>시&#8288;간, 생&#8288;활</td><td>WorldClock, VillageNpc</td><td>하&#8288;루 시&#8288;간, 주&#8288;민 행&#8288;동&#8288;과 일&#8288;정</td></tr>
-<tr><td>실&#8288;내&#8288;외 영&#8288;업</td><td>PochaKitchen, KitchenStock,<br>CookingStation, TableOrder</td><td>공&#8288;유 재&#8288;고, 조&#8288;리, 주&#8288;문, 운&#8288;반, 정&#8288;산 상&#8288;태</td></tr>
-<tr><td>성&#8288;장, 콘&#8288;텐&#8288;츠</td><td>Growth, ContentCatalog,<br>RecipeData, OutdoorMenu</td><td>해&#8288;금 조&#8288;건, 가&#8288;격, 메&#8288;뉴 자&#8288;료</td></tr>
-<tr><td>표&#8288;시, 입&#8288;력</td><td>KitchenHud, InventoryHud,<br>MinimapHud</td><td>상&#8288;태 표&#8288;시&#8288;와 조&#8288;작 선&#8288;택</td></tr>
-<tr><td>진&#8288;행 복&#8288;원</td><td>GameSave, 게&#8288;임 진&#8288;행 상&#8288;태</td><td>지&#8288;역&#8288;과 영&#8288;업, 생&#8288;활 상&#8288;태&#8288;의 저&#8288;장, 복&#8288;원 연&#8288;결</td></tr>
+<tr><td>시작, 지역</td><td>MainSceneLoader, SceneRegion,<br>SceneLoadManager</td><td>최초 연결, 지역, 도착점 조회, 전환 진행</td></tr>
+<tr><td>시간, 생활</td><td>WorldClock, VillageNpc</td><td>하루 시간, 주민 행동과 일정</td></tr>
+<tr><td>실내외 영업</td><td>PochaKitchen, KitchenStock,<br>CookingStation, TableOrder</td><td>공유 재고, 조리, 주문, 운반, 정산 상태</td></tr>
+<tr><td>성장, 콘텐츠</td><td>Growth, ContentCatalog,<br>RecipeData, OutdoorMenu</td><td>해금 조건, 가격, 메뉴 자료</td></tr>
+<tr><td>표시, 입력</td><td>KitchenHud, InventoryHud,<br>MinimapHud</td><td>상태 표시와 조작 선택</td></tr>
+<tr><td>진행 복원</td><td>GameSave, 게임 진행 상태</td><td>지역과 영업, 생활 상태의 저장, 복원 연결</td></tr>
 </tbody>
 </table>
 
@@ -48,3 +50,6 @@ flowchart TD
 [공개 씬 흐름 문서](https://github.com/mjoon31/ham-pocha/blob/dev/Docs/Architecture/Scene_Flow.md) | [저장과 계정](Save-and-Account)
 
 [스크립트 연결 구조와 클래스별 책임](Script-Connections) | [첫 영업일의 호출 흐름](First-Business-Day) | [파일별 공개 여부](Public-Source-Index)
+
+
+다음 문서 | [스크립트 연결 구조](https://github.com/mjoon31/ham-pocha/wiki/Script-Connections)
