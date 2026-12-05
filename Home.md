@@ -18,15 +18,15 @@ Unity 2022.3.62f3 | C# | URP | Android | 싱글 플레이
 
 ## 처음 읽는 순서
 
-- <a href="https://github.com/mjoon31/ham-pocha/wiki/First-Business-Day"><img src="https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/navigation/ham-First-Business-Day-main.png" width="195" height="28" alt="첫 영업일: 채집부터 결산까지"></a>
+- <a href="https://github.com/mjoon31/ham-pocha/wiki/First-Business-Day"><img src="https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/navigation/ham-First-Business-Day-main.png?v=3" width="195" height="32" align="absmiddle" alt="첫 영업일: 채집부터 결산까지"></a>
 
    첫날 안내부터 채집, 입고, 조리, 결산까지 화면과 코드로 따라갑니다.
 
-- <a href="https://github.com/mjoon31/ham-pocha/wiki/AI-Feedback-Cases"><img src="https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/navigation/ham-AI-Feedback-Cases-main.png" width="147" height="28" alt="AI 피드백과 수정 사례"></a>
+- <a href="https://github.com/mjoon31/ham-pocha/wiki/AI-Feedback-Cases"><img src="https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/navigation/ham-AI-Feedback-Cases-main.png?v=3" width="147" height="32" align="absmiddle" alt="AI 피드백과 수정 사례"></a>
 
    저장 복원, 미니맵 초기화, 원격 동기화 오류의 수정 사례입니다.
 
-- <a href="https://github.com/mjoon31/ham-pocha/wiki/Validation-and-Status"><img src="https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/navigation/ham-Validation-and-Status-main.png" width="113" height="28" alt="확인된 검증 결과"></a>
+- <a href="https://github.com/mjoon31/ham-pocha/wiki/Validation-and-Status"><img src="https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/navigation/ham-Validation-and-Status-main.png?v=3" width="113" height="32" align="absmiddle" alt="확인된 검증 결과"></a>
 
    빌드별 검사 환경과 결과, 관련 기록을 정리했습니다.
 
