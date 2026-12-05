@@ -1,36 +1,51 @@
-[홈](https://github.com/mjoon31/ham-pocha/wiki/Home) | [전체 목차](https://github.com/mjoon31/ham-pocha/wiki/Contents)
+<a href="https://github.com/mjoon31/ham-pocha/wiki/Home"><img src="https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/navigation/ham-Home-top.png" width="24" height="26" alt="홈"></a> <a href="https://github.com/mjoon31/ham-pocha/wiki/Contents"><img src="https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/navigation/ham-Contents-top.png" width="63" height="26" alt="전체 목차"></a>
 
-**게임 기획**
+<details open>
+<summary><strong>게임 기획</strong></summary>
 
-- [게임 개요](https://github.com/mjoon31/ham-pocha/wiki/Game-Overview)
-- [코어 루프와 영업](https://github.com/mjoon31/ham-pocha/wiki/Core-Loop-and-Business)
-- [월드와 성장](https://github.com/mjoon31/ham-pocha/wiki/World-and-Progression)
-- [메뉴와 데이터](https://github.com/mjoon31/ham-pocha/wiki/Content-and-Balance)
+- <a href="https://github.com/mjoon31/ham-pocha/wiki/Game-Overview"><img src="https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/navigation/ham-Game-Overview-side.png" width="53" height="20" alt="게임 개요"></a>
+- <a href="https://github.com/mjoon31/ham-pocha/wiki/Core-Loop-and-Business"><img src="https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/navigation/ham-Core-Loop-and-Business-side.png" width="92" height="20" alt="코어 루프와 영업"></a>
+- <a href="https://github.com/mjoon31/ham-pocha/wiki/World-and-Progression"><img src="https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/navigation/ham-World-and-Progression-side.png" width="65" height="20" alt="월드와 성장"></a>
+- <a href="https://github.com/mjoon31/ham-pocha/wiki/Content-and-Balance"><img src="https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/navigation/ham-Content-and-Balance-side.png" width="77" height="20" alt="메뉴와 데이터"></a>
 
-**개발 및 아키텍처**
+</details>
 
-- [시스템 아키텍처](https://github.com/mjoon31/ham-pocha/wiki/System-Architecture)
-- [스크립트 연결 구조](https://github.com/mjoon31/ham-pocha/wiki/Script-Connections)
-- [첫 영업일: 채집부터 결산까지](https://github.com/mjoon31/ham-pocha/wiki/First-Business-Day)
-- [공개 소스와 검증 기록](https://github.com/mjoon31/ham-pocha/wiki/Public-Source-Index)
-- [저장과 계정](https://github.com/mjoon31/ham-pocha/wiki/Save-and-Account)
+<details open>
+<summary><strong>개발 및 아키텍처</strong></summary>
 
-**아트 및 에셋**
+- <a href="https://github.com/mjoon31/ham-pocha/wiki/System-Architecture"><img src="https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/navigation/ham-System-Architecture-side.png" width="65" height="20" alt="시스템 구조"></a>
+- <a href="https://github.com/mjoon31/ham-pocha/wiki/Script-Connections"><img src="https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/navigation/ham-Script-Connections-side.png" width="77" height="20" alt="스크립트 연결"></a>
+- <a href="https://github.com/mjoon31/ham-pocha/wiki/First-Business-Day"><img src="https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/navigation/ham-First-Business-Day-side.png" width="53" height="20" alt="첫 영업일"></a>
+- <a href="https://github.com/mjoon31/ham-pocha/wiki/Public-Source-Index"><img src="https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/navigation/ham-Public-Source-Index-side.png" width="53" height="20" alt="공개 소스"></a>
+- <a href="https://github.com/mjoon31/ham-pocha/wiki/Save-and-Account"><img src="https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/navigation/ham-Save-and-Account-side.png" width="65" height="20" alt="저장과 계정"></a>
 
-- [아트와 UI](https://github.com/mjoon31/ham-pocha/wiki/Art-and-UI)
-- [애니메이션과 사운드](https://github.com/mjoon31/ham-pocha/wiki/Animation-and-Audio)
+</details>
 
-**AI 협업과 개발 자동화**
+<details open>
+<summary><strong>아트 및 에셋</strong></summary>
 
-- [AI 협업 과정과 주요 사례](https://github.com/mjoon31/ham-pocha/wiki/AI-Collaboration)
-- [AI 협업과 개발 프로세스](https://github.com/mjoon31/ham-pocha/wiki/AI-Workflow)
-- [AI 구현과 변경 관리](https://github.com/mjoon31/ham-pocha/wiki/AI-Implementation-Management)
-- [AI와 만든 에디터 도구](https://github.com/mjoon31/ham-pocha/wiki/AI-Editor-Tools)
-- [공개 기록 동기화 자동화](https://github.com/mjoon31/ham-pocha/wiki/AI-Automation)
-- [AI 피드백과 수정 사례](https://github.com/mjoon31/ham-pocha/wiki/AI-Feedback-Cases)
+- <a href="https://github.com/mjoon31/ham-pocha/wiki/Art-and-UI"><img src="https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/navigation/ham-Art-and-UI-side.png" width="54" height="20" alt="아트와 UI"></a>
+- <a href="https://github.com/mjoon31/ham-pocha/wiki/Animation-and-Audio"><img src="https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/navigation/ham-Animation-and-Audio-side.png" width="77" height="20" alt="동작과 사운드"></a>
 
-**진행 현황**
+</details>
 
-- [확인된 검증 결과](https://github.com/mjoon31/ham-pocha/wiki/Validation-and-Status)
-- [트러블슈팅](https://github.com/mjoon31/ham-pocha/wiki/Troubleshooting)
-- [남은 개발과 서비스 준비](https://github.com/mjoon31/ham-pocha/wiki/Remaining-Work)
+<details open>
+<summary><strong>AI 협업과 개발 자동화</strong></summary>
+
+- <a href="https://github.com/mjoon31/ham-pocha/wiki/AI-Collaboration"><img src="https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/navigation/ham-AI-Collaboration-side.png" width="53" height="20" alt="협업 사례"></a>
+- <a href="https://github.com/mjoon31/ham-pocha/wiki/AI-Workflow"><img src="https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/navigation/ham-AI-Workflow-side.png" width="77" height="20" alt="협업 프로세스"></a>
+- <a href="https://github.com/mjoon31/ham-pocha/wiki/AI-Implementation-Management"><img src="https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/navigation/ham-AI-Implementation-Management-side.png" width="53" height="20" alt="변경 관리"></a>
+- <a href="https://github.com/mjoon31/ham-pocha/wiki/AI-Editor-Tools"><img src="https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/navigation/ham-AI-Editor-Tools-side.png" width="65" height="20" alt="에디터 도구"></a>
+- <a href="https://github.com/mjoon31/ham-pocha/wiki/AI-Automation"><img src="https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/navigation/ham-AI-Automation-side.png" width="65" height="20" alt="공개 동기화"></a>
+- <a href="https://github.com/mjoon31/ham-pocha/wiki/AI-Feedback-Cases"><img src="https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/navigation/ham-AI-Feedback-Cases-side.png" width="77" height="20" alt="피드백과 수정"></a>
+
+</details>
+
+<details open>
+<summary><strong>진행 현황</strong></summary>
+
+- <a href="https://github.com/mjoon31/ham-pocha/wiki/Validation-and-Status"><img src="https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/navigation/ham-Validation-and-Status-side.png" width="53" height="20" alt="검증 결과"></a>
+- <a href="https://github.com/mjoon31/ham-pocha/wiki/Troubleshooting"><img src="https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/navigation/ham-Troubleshooting-side.png" width="80" height="20" alt="문제 해결 사례"></a>
+- <a href="https://github.com/mjoon31/ham-pocha/wiki/Remaining-Work"><img src="https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/navigation/ham-Remaining-Work-side.png" width="53" height="20" alt="출시 준비"></a>
+
+</details>

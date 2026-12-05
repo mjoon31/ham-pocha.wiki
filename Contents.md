@@ -1,40 +1,99 @@
 <p align="center"><img src="https://mjoon31.github.io/mjoon31/assets/media/ham-pocha/app-icon.png" width="150" height="150" alt="햄포차 앱 아이콘"></p>
 
-[홈](https://github.com/mjoon31/ham-pocha/wiki/Home) | [전체 목차](https://github.com/mjoon31/ham-pocha/wiki/Contents)
+<a href="https://github.com/mjoon31/ham-pocha/wiki/Home"><img src="https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/navigation/ham-Home-top.png" width="24" height="26" alt="홈"></a> <a href="https://github.com/mjoon31/ham-pocha/wiki/Contents"><img src="https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/navigation/ham-Contents-top.png" width="63" height="26" alt="전체 목차"></a>
 
 # 전체 목차
 
 ## 게임 기획
 
-- [게임 개요](https://github.com/mjoon31/ham-pocha/wiki/Game-Overview) | 숲에서 모은 재료가 포차의 메뉴와 다음 탐험으로 이어집니다.
-- [코어 루프와 영업](https://github.com/mjoon31/ham-pocha/wiki/Core-Loop-and-Business) | 실내에서는 주문마다 직접 조리하고 서빙합니다. 야시장은 꼬치를 진열해 자동 판매하므로 두 영업 공간에서 맡는 일이 다릅니다.
-- [월드와 성장](https://github.com/mjoon31/ham-pocha/wiki/World-and-Progression) | 계절 숲의 재료와 메뉴 해금이 다음 탐험의 목적을 만듭니다.
-- [메뉴와 데이터](https://github.com/mjoon31/ham-pocha/wiki/Content-and-Balance) | 메뉴 성장과 해금 조건을 영업 중 유저가 내리는 선택에 연결합니다.
+- <a href="https://github.com/mjoon31/ham-pocha/wiki/Game-Overview"><img src="https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/navigation/ham-Game-Overview-main.png" width="65" height="28" alt="게임 개요"></a>
+
+   숲에서 재료를 모아 포차를 운영하는 게임의 주요 콘텐츠입니다.
+
+- <a href="https://github.com/mjoon31/ham-pocha/wiki/Core-Loop-and-Business"><img src="https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/navigation/ham-Core-Loop-and-Business-main.png" width="113" height="28" alt="코어 루프와 영업"></a>
+
+   채집과 입고부터 실내 조리·서빙, 야시장 판매와 마감까지 이어지는 흐름입니다.
+
+- <a href="https://github.com/mjoon31/ham-pocha/wiki/World-and-Progression"><img src="https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/navigation/ham-World-and-Progression-main.png" width="80" height="28" alt="월드와 성장"></a>
+
+   계절 숲의 재료와 해금 조건, 주민의 하루와 집 꾸미기를 설명합니다.
+
+- <a href="https://github.com/mjoon31/ham-pocha/wiki/Content-and-Balance"><img src="https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/navigation/ham-Content-and-Balance-main.png" width="94" height="28" alt="메뉴와 데이터"></a>
+
+   음식별 재료와 조리 시간, 판매가를 관리하는 데이터 구성입니다.
+
 
 ## 개발 및 아키텍처
 
-- [시스템 아키텍처](https://github.com/mjoon31/ham-pocha/wiki/System-Architecture) | 포차를 나간 동안에도 조리와 손님 행동이 이어져야 합니다. 공통 상태를 Main에 남기고 지역을 별도 씬으로 관리합니다.
-- [스크립트 연결 구조](https://github.com/mjoon31/ham-pocha/wiki/Script-Connections) | 하루의 시간, 영업 상태, 화면 표시를 서로 다른 스크립트가 담당합니다. 지역이 바뀔 때 어떤 참조가 유지되는지 따라갈 수 있습니다.
-- [첫 영업일: 채집부터 결산까지](https://github.com/mjoon31/ham-pocha/wiki/First-Business-Day) | 첫날 안내에서 채집, 입고, 조리, 결산까지 실제 화면과 호출 흐름을 순서대로 확인합니다.
-- [공개 소스와 검증 기록](https://github.com/mjoon31/ham-pocha/wiki/Public-Source-Index) | 영업과 저장 도구의 동작을 공개 코드에서 확인할 수 있습니다.
-- [저장과 계정](https://github.com/mjoon31/ham-pocha/wiki/Save-and-Account) | 계정에 따른 저장 상태와 기기 전환 시 복원 경로를 살펴봅니다.
+- <a href="https://github.com/mjoon31/ham-pocha/wiki/System-Architecture"><img src="https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/navigation/ham-System-Architecture-main.png" width="109" height="28" alt="시스템 아키텍처"></a>
+
+   공통 상태를 유지하는 Main 씬과 지역 씬의 연결 구조입니다.
+
+- <a href="https://github.com/mjoon31/ham-pocha/wiki/Script-Connections"><img src="https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/navigation/ham-Script-Connections-main.png" width="128" height="28" alt="스크립트 연결 구조"></a>
+
+   게임 시작과 첫 영업일에서 주요 클래스가 연결되는 순서를 설명합니다.
+
+- <a href="https://github.com/mjoon31/ham-pocha/wiki/First-Business-Day"><img src="https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/navigation/ham-First-Business-Day-main.png" width="195" height="28" alt="첫 영업일: 채집부터 결산까지"></a>
+
+   첫날 안내부터 채집, 입고, 조리, 결산까지 화면과 코드로 따라갑니다.
+
+- <a href="https://github.com/mjoon31/ham-pocha/wiki/Public-Source-Index"><img src="https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/navigation/ham-Public-Source-Index-main.png" width="146" height="28" alt="공개 소스와 검증 기록"></a>
+
+   공개된 코드와 도구, 구조 문서와 검증 기록을 모았습니다.
+
+- <a href="https://github.com/mjoon31/ham-pocha/wiki/Save-and-Account"><img src="https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/navigation/ham-Save-and-Account-main.png" width="80" height="28" alt="저장과 계정"></a>
+
+   진행 저장과 계정 전환, 클라우드 복원에 사용하는 구조입니다.
+
 
 ## 아트 및 에셋
 
-- [아트와 UI](https://github.com/mjoon31/ham-pocha/wiki/Art-and-UI) | 계절 숲의 색, 조리 대상과 영업 HUD가 작은 화면에서 어떤 정보를 전달하는지 살펴봅니다.
-- [애니메이션과 사운드](https://github.com/mjoon31/ham-pocha/wiki/Animation-and-Audio) | 이동과 조리 동작이 바뀌는 순간을 애니메이션과 소리로 전달합니다.
+- <a href="https://github.com/mjoon31/ham-pocha/wiki/Art-and-UI"><img src="https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/navigation/ham-Art-and-UI-main.png" width="68" height="28" alt="아트와 UI"></a>
+
+   계절별 색과 카툰 표현, 영업 HUD와 미니맵 구성을 설명합니다.
+
+- <a href="https://github.com/mjoon31/ham-pocha/wiki/Animation-and-Audio"><img src="https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/navigation/ham-Animation-and-Audio-main.png" width="139" height="28" alt="애니메이션과 사운드"></a>
+
+   캐릭터 동작과 상황별 효과음, 동작 미리보기 도구를 소개합니다.
+
 
 ## AI 협업과 개발 자동화
 
-- [AI 협업 과정과 주요 사례](https://github.com/mjoon31/ham-pocha/wiki/AI-Collaboration) | 게임 규칙과 채택 여부는 개발자가 결정하고 AI에 맡긴 구현을 검사 단위로 나눴습니다.
-- [AI 협업과 개발 프로세스](https://github.com/mjoon31/ham-pocha/wiki/AI-Workflow) | 초기에는 기능별 대화로 작업을 분리했고 이후 총괄 대화에서 범위와 인계 내용을 정했습니다.
-- [AI 구현과 변경 관리](https://github.com/mjoon31/ham-pocha/wiki/AI-Implementation-Management) | 기능을 요청할 때 유지해야 할 동작과 완료 조건을 명시하고 변경 결과를 검수합니다.
-- [AI와 만든 에디터 도구](https://github.com/mjoon31/ham-pocha/wiki/AI-Editor-Tools) | 여러 프리팹을 한 번에 등록할 때 중복 등록과 기존 설정 변경을 확인합니다.
-- [공개 기록 동기화 자동화](https://github.com/mjoon31/ham-pocha/wiki/AI-Automation) | 허용한 파일과 커밋만 공개 브랜치로 전달하는 과정을 자동화했습니다.
-- [AI 피드백과 수정 사례](https://github.com/mjoon31/ham-pocha/wiki/AI-Feedback-Cases) | 비활성 객체 복원과 미니맵 초기화에서 놓친 조건을 추적합니다.
+- <a href="https://github.com/mjoon31/ham-pocha/wiki/AI-Collaboration"><img src="https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/navigation/ham-AI-Collaboration-main.png" width="165" height="28" alt="AI 협업 과정과 주요 사례"></a>
+
+   공개 동기화, 에디터 도구, 대화 배분을 개선한 사례입니다.
+
+- <a href="https://github.com/mjoon31/ham-pocha/wiki/AI-Workflow"><img src="https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/navigation/ham-AI-Workflow-main.png" width="161" height="28" alt="AI 협업과 개발 프로세스"></a>
+
+   개발자와 AI의 역할, 작업 요청과 검수, 대화 인계 방식을 정리했습니다.
+
+- <a href="https://github.com/mjoon31/ham-pocha/wiki/AI-Implementation-Management"><img src="https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/navigation/ham-AI-Implementation-Management-main.png" width="132" height="28" alt="AI 구현과 변경 관리"></a>
+
+   기능별 작업 범위와 기여 기록, 수정과 재검수 과정을 설명합니다.
+
+- <a href="https://github.com/mjoon31/ham-pocha/wiki/AI-Editor-Tools"><img src="https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/navigation/ham-AI-Editor-Tools-main.png" width="147" height="28" alt="AI와 만든 에디터 도구"></a>
+
+   저장 ID 부여, 프리팹 배치와 콘텐츠 검사를 돕는 도구입니다.
+
+- <a href="https://github.com/mjoon31/ham-pocha/wiki/AI-Automation"><img src="https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/navigation/ham-AI-Automation-main.png" width="161" height="28" alt="공개 기록 동기화 자동화"></a>
+
+   승인된 파일과 개발 기록을 공개 저장소로 전달하는 자동화입니다.
+
+- <a href="https://github.com/mjoon31/ham-pocha/wiki/AI-Feedback-Cases"><img src="https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/navigation/ham-AI-Feedback-Cases-main.png" width="147" height="28" alt="AI 피드백과 수정 사례"></a>
+
+   저장 복원, 미니맵 초기화, 원격 동기화 오류의 수정 사례입니다.
+
 
 ## 진행 현황
 
-- [확인된 검증 결과](https://github.com/mjoon31/ham-pocha/wiki/Validation-and-Status) | 출시 준비 중 | 공개 Android 검수 기록 2026.11.23~11.24 | code37 야시장 임시 해금, code47 업데이트와 앱 진입
-- [트러블슈팅](https://github.com/mjoon31/ham-pocha/wiki/Troubleshooting) | 개발 중 발생한 현상에서 실제 수정과 검증 기록으로 이동할 수 있습니다.
-- [남은 개발과 서비스 준비](https://github.com/mjoon31/ham-pocha/wiki/Remaining-Work) | 비공개 테스트와 출시 준비, 출시 후 개발 계획을 정리했습니다.
+- <a href="https://github.com/mjoon31/ham-pocha/wiki/Validation-and-Status"><img src="https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/navigation/ham-Validation-and-Status-main.png" width="113" height="28" alt="확인된 검증 결과"></a>
+
+   빌드별 검사 환경과 결과, 관련 기록을 정리했습니다.
+
+- <a href="https://github.com/mjoon31/ham-pocha/wiki/Troubleshooting"><img src="https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/navigation/ham-Troubleshooting-main.png" width="76" height="28" alt="트러블슈팅"></a>
+
+   저장, 영업, 계정과 성능 문제를 관련 이슈와 연결했습니다.
+
+- <a href="https://github.com/mjoon31/ham-pocha/wiki/Remaining-Work"><img src="https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/navigation/ham-Remaining-Work-main.png" width="161" height="28" alt="남은 개발과 서비스 준비"></a>
+
+   출시 전 테스트 범위와 서비스 준비, 출시 후 개발 계획입니다.

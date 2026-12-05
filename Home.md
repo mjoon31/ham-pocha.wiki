@@ -18,9 +18,18 @@ Unity 2022.3.62f3 | C# | URP | Android | 싱글 플레이
 
 ## 처음 읽는 순서
 
-1. [첫 영업일: 채집부터 결산까지](https://github.com/mjoon31/ham-pocha/wiki/First-Business-Day) | 첫날 안내에서 채집, 입고, 조리, 결산까지 실제 화면과 호출 흐름을 순서대로 확인합니다.
-2. [AI 피드백과 수정 사례](https://github.com/mjoon31/ham-pocha/wiki/AI-Feedback-Cases) | 비활성 객체 복원과 미니맵 초기화에서 놓친 조건을 추적합니다.
-3. [확인된 검증 결과](https://github.com/mjoon31/ham-pocha/wiki/Validation-and-Status) | 출시 준비 중 | 공개 Android 검수 기록 2026.11.23~11.24 | code37 야시장 임시 해금, code47 업데이트와 앱 진입
+- <a href="https://github.com/mjoon31/ham-pocha/wiki/First-Business-Day"><img src="https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/navigation/ham-First-Business-Day-main.png" width="195" height="28" alt="첫 영업일: 채집부터 결산까지"></a>
+
+   첫날 안내부터 채집, 입고, 조리, 결산까지 화면과 코드로 따라갑니다.
+
+- <a href="https://github.com/mjoon31/ham-pocha/wiki/AI-Feedback-Cases"><img src="https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/navigation/ham-AI-Feedback-Cases-main.png" width="147" height="28" alt="AI 피드백과 수정 사례"></a>
+
+   저장 복원, 미니맵 초기화, 원격 동기화 오류의 수정 사례입니다.
+
+- <a href="https://github.com/mjoon31/ham-pocha/wiki/Validation-and-Status"><img src="https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/navigation/ham-Validation-and-Status-main.png" width="113" height="28" alt="확인된 검증 결과"></a>
+
+   빌드별 검사 환경과 결과, 관련 기록을 정리했습니다.
+
 
 ## 프로젝트 소개
 
