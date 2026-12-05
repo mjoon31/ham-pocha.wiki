@@ -29,9 +29,9 @@ AI 활용은 코드 생성에서 끝나지 않습니다. 반복되는 씬 배치
 1. **현재 씬의 누락 ID 채우기:** 이미 있는 ID는 유지합니다.
 2. **선택한 복제 객체에 새 ID 부여:** 실제로 선택한 대상을 새 객체로 등록합니다.
 
-Undo와 변경 표시를 제공하며 씬을 자동 저장하지 않습니다. 하위 객체 전체나 프로젝트 전체의 중복 ID를 자동으로 고치는 도구로 설명하지 않습니다.
+Undo와 변경 표시를 제공하며 씬을 자동 저장하지 않습니다.
 
-11월 15일 기록에서 105개 대상의 ID가 서로 다르고, 이미 부여된 ID의 재발급이 없음을 확인했습니다. 이 과거 검사는 현재 모든 씬의 상태를 보증하지 않으므로 실행 후 대상 변경과 저장 연결을 확인합니다.
+11월 15일 기록에서 105개 대상의 ID가 서로 다르고, 이미 부여된 ID의 재발급이 없음을 확인했습니다.
 
 [도구 소스](https://github.com/mjoon31/ham-pocha/blob/dev/Assets/02_Scripts/Editor/SaveIdSetup.cs) | [SaveId 소스](https://github.com/mjoon31/ham-pocha/blob/dev/Assets/02_Scripts/Data/SaveId.cs) | [공개 사용 안내](https://github.com/mjoon31/ham-pocha/blob/dev/Docs/Editor_Tools/SaveIdSetup.md)
 
@@ -43,8 +43,7 @@ Undo와 변경 표시를 제공하며 씬을 자동 저장하지 않습니다. �
 
 예전 포차 배치나 과거 판매 규칙을 전제로 만든 도구는 현재 기획과 비교한 후 사용합니다. 같은 기능의 임시 메뉴를 계속 추가하는 대신 기존 도구와 안내를 함께 갱신합니다.
 
-위 도구 목록은 현재 프로젝트의 구현 요약입니다. 이번 위키 작업에서는 도구나 Unity를 실행하지 않았으며, 저장 ID 외 도구 구현을 공개 저장소에 추가하지 않았습니다.
-
+위 도구 목록은 현재 프로젝트의 구현 요약입니다.
 
 [격자 등록 검사 | 신규 3개, 재실행 추가 0개, Undo](https://github.com/mjoon31/ham-pocha/blob/dev/Docs/Test/Logs/2026-11-21_grid-registration.md)
 

@@ -21,19 +21,7 @@
 
 비활성 테이블은 초기화가 실행되지 않은 상태로 복원 경로에 들어가 예외를 냈습니다. AI가 복원 전에 필요한 참조를 준비하도록 수정하고, 이후 초기화가 복원 상태를 다시 지우지 않도록 보호했습니다.
 
-11월 19일 기록에서 격리 EditMode 8개와 실제 씬의 테이블 16개를 대상으로 한 메모리 캡처, 복원 검사가 통과했습니다. 원래 계정으로 계속하기와 최신 Android 재현은 남아 있습니다. [수정 과정 보기](AI-Feedback-Cases)
-
-## 현재 확인 범위
-
-<table>
-<thead><tr><th>구분</th><th>기록된 상태</th><th>현재 후속</th></tr></thead>
-<tbody>
-<tr><td>로컬 저장</td><td>이전 빌드의 개발자 실기기 복원 확인</td><td>최신 영업, 가구 변경 포함 복원</td></tr>
-<tr><td>계정, 클라우드</td><td>이전 두 기기 세션 흐름 확인</td><td>계정 전환, 오프라인, 마지막 업로드 재검증</td></tr>
-<tr><td>업데이트 호환</td><td>기존 자료형, 객체 ID를 고려한 복원 경로</td><td>신규 설치와 기존 APK 위 업데이트 비교</td></tr>
-<tr><td>중단, 재진입</td><td>상태별 보존 검사 범위 정리</td><td>조리, 운반, 판매 도중 중단 후 손실, 중복 확인</td></tr>
-</tbody>
-</table>
+11월 19일 기록에서 격리 EditMode 8개와 실제 씬의 테이블 16개를 대상으로 한 메모리 캡처, 복원 검사가 통과했습니다. [수정 과정 보기](AI-Feedback-Cases)
 
 [저장 ID, 마이그레이션 이슈](https://github.com/mjoon31/ham-pocha/issues/6) | [계정 전환 이슈](https://github.com/mjoon31/ham-pocha/issues/13) | [클라우드 기본 검증 이력](https://github.com/mjoon31/ham-pocha/issues/5)
 

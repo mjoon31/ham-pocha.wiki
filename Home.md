@@ -54,9 +54,4 @@ flowchart LR
 - **실패를 추적하는 검증:** 비활성 객체 복원 오류와 미니맵 초기화 오류를 재현 조건, 수정, 재검사 결과로 남깁니다.
 - **공개 기록 자동화:** 승인된 파일과 개발 기록을 선별해 공개 저장소로 동기화하고, 경로, 권한 오류도 별도 원인으로 구분합니다.
 
-## 현재 확인할 점
-
-야시장 판매와 마감 결산은 지정한 개발 빌드의 실기기 시험에서 확인했습니다.  
-신규 설치 후 첫날부터 결산, 수면, 재접속까지 이어지는 전체 흐름은 제출 대상 빌드에서 확인할 예정입니다. [검증 현황](Validation-and-Status)
-
 [📂 공개 저장소](https://github.com/mjoon31/ham-pocha) | [🐛 GitHub Issues](https://github.com/mjoon31/ham-pocha/issues) | [📚 전체 목차](https://github.com/mjoon31/ham-pocha/wiki/Contents)

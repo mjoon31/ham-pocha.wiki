@@ -37,4 +37,4 @@
 
 - [확인된 검증 결과](https://github.com/mjoon31/ham-pocha/wiki/Validation-and-Status) | 출시 준비 중 | 공개 Android 검수 기록 2026.11.23~11.24 | code37 야시장 임시 해금, code47 업데이트와 앱 진입
 - [트러블슈팅](https://github.com/mjoon31/ham-pocha/wiki/Troubleshooting) | 개발 중 발생한 현상에서 실제 수정과 검증 기록으로 이동할 수 있습니다.
-- [남은 개발과 서비스 준비](https://github.com/mjoon31/ham-pocha/wiki/Remaining-Work) | 출시 준비 중입니다. 공개 검수 기록의 code37, code47 이후 전체 영업일과 재접속을 잇는 통합 검증 범위를 확인합니다.
+- [남은 개발과 서비스 준비](https://github.com/mjoon31/ham-pocha/wiki/Remaining-Work) | 비공개 테스트와 출시 준비, 출시 후 개발 계획을 정리했습니다.

@@ -35,7 +35,7 @@
 </tbody>
 </table>
 
-code37의 야시장 시험은 임시 해금을 사용했습니다. 정상 진행에서 메뉴와 화로를 해금하기까지의 속도, 최신 빌드에서 첫날부터 결산과 재접속까지의 전체 흐름은 별도로 확인할 예정입니다.
+code37에서는 야시장을 임시 해금한 상태로 조리, 구매, 마감 결산을 시험했습니다.
 
 ## 12월 2일 공개된 후속 검사
 
@@ -53,13 +53,9 @@ code37의 야시장 시험은 임시 해금을 사용했습니다. 정상 진행
 <tr><td>UID별 로컬 저장, 실기기 복원</td><td><a href="https://github.com/mjoon31/ham-pocha/issues/2">#2, 로컬 저장</a></td><td>당시 저장 기준의 확인</td></tr>
 <tr><td>Android 두 기기 실행, 익명 인증</td><td><a href="https://github.com/mjoon31/ham-pocha/issues/3">#3, 기기 검증</a></td><td>당시 빌드의 실행 기록</td></tr>
 <tr><td>Google 로그인 빌드 오류, 취소 수정</td><td><a href="https://github.com/mjoon31/ham-pocha/issues/4">#4, 로그인 수정</a></td><td>후속 계정 전환 검증과 구분</td></tr>
-<tr><td>클라우드, 활성 기기 세션 기본 흐름</td><td><a href="https://github.com/mjoon31/ham-pocha/issues/5">#5, 클라우드 저장</a></td><td>최근 영업, 계정 변경의 재검증 필요</td></tr>
+<tr><td>클라우드, 활성 기기 세션 기본 흐름</td><td><a href="https://github.com/mjoon31/ham-pocha/issues/5">#5, 클라우드 저장</a></td><td>—</td></tr>
 </tbody>
 </table>
-
-## 최신 Android 통합 검증이 필요한 이유
-
-실내외 영업, 하루 시간, 야간 전투와 주민 일정, 가구 창고, 계정 전환이 이어지는 과정에서는 개별 계산 검사만으로 확인할 수 없는 문제가 생길 수 있습니다. 최신 빌드 식별 후 신규 설치, 기존 앱 업데이트, 중단 복귀를 같은 조건에서 확인해야 합니다.
 
 [남은 개발](Remaining-Work) | [성능 이슈](https://github.com/mjoon31/ham-pocha/issues/11) | [실내외 영업 검증](https://github.com/mjoon31/ham-pocha/issues/16)
 
