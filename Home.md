@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 🐹 햄포차 | HAM POCHA
+# 햄포차 | HAM POCHA
 
 ### 숲에서 모은 재료가 포차의 한 끼가 되기까지
 
@@ -10,7 +10,7 @@
 
 Unity 2022.3.62f3 | C# | URP | Android | 싱글 플레이
 
-[🎮 게임 살펴보기](https://github.com/mjoon31/ham-pocha/wiki/Game-Overview) | [🤖 AI 협업 과정과 주요 사례](https://github.com/mjoon31/ham-pocha/wiki/AI-Collaboration) | [⚙️ 개발 자동화](https://github.com/mjoon31/ham-pocha/wiki/AI-Automation)
+[게임 살펴보기](https://github.com/mjoon31/ham-pocha/wiki/Game-Overview) | [AI 협업 과정과 주요 사례](https://github.com/mjoon31/ham-pocha/wiki/AI-Collaboration) | [개발 자동화](https://github.com/mjoon31/ham-pocha/wiki/AI-Automation)
 
 </div>
 
@@ -45,10 +45,10 @@ Unity 2022.3.62f3 | C# | URP | Android | 싱글 플레이
 ~~~mermaid
 %%{init: {"flowchart": {"htmlLabels": false, "wrappingWidth": 340}}}%%
 flowchart LR
-    A["🌳 탐험, 수집"] --> B["🧊 재료 입고"]
-    B --> C["🍳 주문, 조리"]
-    C --> D["🍽️ 서빙, 판매"]
-    D --> E["✨ 성장, 확장"]
+    A["탐험, 수집"] --> B["재료 입고"]
+    B --> C["주문, 조리"]
+    C --> D["서빙, 판매"]
+    D --> E["성장, 확장"]
     E --> A
 ~~~
 
@@ -60,4 +60,4 @@ flowchart LR
 - **실패를 추적하는 검증:** 비활성 객체 복원 오류와 미니맵 초기화 오류를 재현 조건, 수정, 재검사 결과로 남깁니다.
 - **공개 기록 자동화:** 승인된 파일과 개발 기록을 선별해 공개 저장소로 동기화하고, 경로, 권한 오류도 별도 원인으로 구분합니다.
 
-[📂 공개 저장소](https://github.com/mjoon31/ham-pocha) | [🐛 GitHub Issues](https://github.com/mjoon31/ham-pocha/issues) | [📚 전체 목차](https://github.com/mjoon31/ham-pocha/wiki/Contents)
+[공개 저장소](https://github.com/mjoon31/ham-pocha) | [GitHub Issues](https://github.com/mjoon31/ham-pocha/issues) | [전체 목차](https://github.com/mjoon31/ham-pocha/wiki/Contents)

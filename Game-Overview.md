@@ -33,7 +33,7 @@
 
 ## 개발기획서 PDF
 
-[📄 미리보기](https://github.com/mjoon31/mjoon31/blob/main/docs/assets/resources/ham-pocha/game-design.pdf) | [⬇️ 다운로드](https://raw.githubusercontent.com/mjoon31/mjoon31/main/docs/assets/resources/ham-pocha/game-design.pdf)
+[미리보기](https://github.com/mjoon31/mjoon31/blob/main/docs/assets/resources/ham-pocha/game-design.pdf) | [다운로드](https://raw.githubusercontent.com/mjoon31/mjoon31/main/docs/assets/resources/ham-pocha/game-design.pdf)
 
 핵심 플레이와 운영 규칙, 첫 버전 제작 범위와 순서, 출시 후 개발 계획을 정리한 기획서입니다.
 
