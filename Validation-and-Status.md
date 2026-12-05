@@ -16,7 +16,7 @@
 <tbody>
 <tr><td nowrap width="110">11월&nbsp;19일</td><td>AI, 저장 복원<br>격리 EditMode와 씬 객체</td><td>8개 검사 PASS<br>테이블 16개 메모리 캡처, 복원 PASS</td><td>실제 계정 계속하기, 최신 Android</td><td><a href="https://github.com/mjoon31/ham-pocha/issues/16">#16 비활성 테이블 복원</a>, <a href="https://github.com/mjoon31/ham-pocha/wiki/AI-Feedback-Cases">8개 검사와 16개 테이블 요약</a></td></tr>
 <tr><td nowrap width="110">11월&nbsp;20일</td><td>AI, 시간, 세션 코드<br>격리 컴파일, 합성 데이터</td><td>후속 회차에서 시간, 세션 29개 PASS<br>음식 정리, 손실 규칙 13개 PASS</td><td>실제 주민, 야간 숲, 수면, 결산 연동</td><td><a href="https://github.com/mjoon31/ham-pocha/blob/main/Docs/Test/Logs/2026-11-20_daily-gameplay.md">시간, 세션 합성 검사</a></td></tr>
-<tr><td nowrap width="110">11월&nbsp;21일</td><td>AI, 야외 해금, 주민 일정</td><td>별도 C# 컴파일 PASS<br>Lv.5, 5,000골드 에셋 정적 확인 PASS</td><td>구매 경계, 기존 저장, 실제 귀가, 외출</td><td><a href="https://github.com/mjoon31/ham-pocha/issues/16">#16 야외 해금 후속</a> (당시 일정 컴파일 로그 비공개)</td></tr>
+<tr><td nowrap width="110">11월&nbsp;21일</td><td>AI, 야외 해금, 주민 일정</td><td>별도 C# 컴파일 PASS<br>당시 빌드의 야시장 개방 조건 확인(Lv.5, 5,000골드)</td><td>구매 경계, 기존 저장, 실제 귀가, 외출</td><td><a href="https://github.com/mjoon31/ham-pocha/issues/16">#16 야외 해금 후속</a> (당시 일정 컴파일 로그 비공개)</td></tr>
 <tr><td nowrap width="110">11월&nbsp;21일</td><td>AI, 미니맵<br>Unity EditMode 프리뷰</td><td>지역별 렌더, 표시, 참조 검사 PASS</td><td>정상 플레이, 터치, 화면비, 장시간 성능</td><td><a href="https://github.com/mjoon31/ham-pocha/wiki/Validation-and-Status/d1e2a4f208e2fc27f57026e41fdf9fae1bd3e162">11월 검수 요약</a>, 당시 EditMode 원본 비공개</td></tr>
 </tbody>
 </table>
