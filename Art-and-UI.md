@@ -18,9 +18,27 @@
 
 ## 영업 HUD와 조작
 
-실내외 영업은 시계, 개점 상태, 주문, 조리, 재료, 음식 보관을 함께 보여줍니다. 터치와 조이스틱으로 슬롯을 고르고, 상호작용 거리와 손에 든 재료에 맞춰 조리 동작을 연결합니다.
+실내외 영업 화면에는 시계와 개점 상태가 표시됩니다. 손님이나 설비에 다가가 주문을 받거나 조리할 수 있습니다.
 
 포차 입장과 개점은 별도입니다. 포차 안이나 마을의 HUD 영업 버튼으로 문을 열고 닫습니다. 손님 대기 경고, 판매 연출, 마감 잔여 주문과 결산 표시는 현재 실기기 검수 범위입니다.
+
+### 실내 주문과 조리대
+
+주문을 받기 전에는 손님 머리 위에 느낌표가 뜹니다. 주문을 받으면 같은 위치에 음식 아이콘과 남은 시간이 표시됩니다. 이전의 화면 한쪽 주문 카드는 제거했습니다.
+
+조리대에서 메뉴를 고르면 화구 위 음식 아이콘 아래에 아직 넣어야 할 재료와 수량이 뜹니다. 한 개가 필요할 때도 ‘×1’을 표시합니다. 재료를 넣으면 필요한 수량이 줄고, 다 넣은 재료의 아이콘은 사라집니다. 회수한 재료는 다시 표시하며, 조리가 시작되면 재료 줄을 숨깁니다.
+
+![손님 머리 위 주문과 남은 시간](https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/gameplay/customer-orders.jpg)
+
+![조리대마다 다른 메뉴와 필요한 재료 수량](https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/gameplay/cooker-ingredients.jpg)
+
+### 야시장 화로
+
+화로의 큰 아이콘과 타이머는 현재 굽는 꼬치를 보여줍니다. 아래의 작은 아이콘과 ‘진열 대기 ×N’은 이미 익은 꼬치의 메뉴와 수량을 보여줍니다. 두 메뉴가 다르면 서로 다른 아이콘이 표시됩니다. 진열대가 가득 차면 ‘진열대 가득 참 ×N’으로 바뀌고, 대기 수량이 0이 되면 작은 아이콘과 문구가 사라집니다.
+
+![화로의 현재 조리 메뉴와 별도로 표시되는 진열 대기 꼬치](https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/gameplay/market-grill-display-queue.jpg)
+
+화로의 진열 간격과 마감 규칙은 영업 문서에서 확인할 수 있습니다. [코어 루프와 영업](Core-Loop-and-Business)
 
 ## 미니맵
 
@@ -34,9 +52,5 @@ ToonPropBuilder로 팔레트, 카툰 명암을 적용하고, PrefabPlacement로 
 
 [AI 에디터 도구](AI-Editor-Tools) | [월드 관련 이슈](https://github.com/mjoon31/ham-pocha/issues/15)
 
-
-![주문과 조리대가 보이는 햄포차 화면](https://mjoon31.github.io/mjoon31/assets/media/ham-pocha/02-cook-to-order.png)
-
-조리대와 주문 표시가 한 화면에 담긴 기존 소개 이미지입니다.
 
 다음 문서 | [애니메이션과 사운드](https://github.com/mjoon31/ham-pocha/wiki/Animation-and-Audio)
