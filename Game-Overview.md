@@ -15,7 +15,7 @@
 <tr><td>플랫폼</td><td>Android | 가로 화면 | 싱글 플레이</td></tr>
 <tr><td>기술 스택</td><td>Unity 2022.3.62f3 | C# | URP | Firebase</td></tr>
 <tr><td>시점</td><td>3D 고정 사선 탑뷰</td></tr>
-<tr><td>개발 기간</td><td>2026.11.05 ~ 2026.12.10 | 출시 준비 중</td></tr>
+<tr><td>개발 기간</td><td>2026.11.05 ~ 2026.12.12 | 출시 준비 중</td></tr>
 <tr><td>캐릭터</td><td>2등신 햄스터와 재료를 떨어뜨리는 숲 몬스터</td></tr>
 <tr><td>활동</td><td>탐험, 채집, 가벼운 사냥, 실내 조리, 서빙, 야외 꼬치 판매, 집 꾸미기</td></tr>
 <tr><td>개발 인원</td><td>개인 개발 | AI 협업</td></tr>
@@ -36,6 +36,10 @@
 [미리보기](https://github.com/mjoon31/mjoon31/blob/main/docs/assets/resources/ham-pocha/game-design.pdf) | [다운로드](https://raw.githubusercontent.com/mjoon31/mjoon31/main/docs/assets/resources/ham-pocha/game-design.pdf)
 
 핵심 플레이와 운영 규칙, 첫 버전 제작 범위와 순서, 출시 후 개발 계획을 정리한 기획서입니다.
+
+## 포트폴리오 자료
+
+[햄포차 상세페이지의 프로젝트 자료](https://mjoon31.github.io/mjoon31/projects/ham-pocha/#resources)에서 소개문서, 기획서, 기술개발문서, 데이터테이블 PDF를 볼 수 있습니다.
 
 ## 이어서 보기
 
