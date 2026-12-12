@@ -13,6 +13,7 @@
 <thead><tr><th>분야</th><th>문제와 현재 작업</th><th>연결</th></tr></thead>
 <tbody>
 <tr><td>저장 복원</td><td>비활성 객체 초기화 누락 수정, 최신 계정, 업데이트 복원 후속</td><td><a href="https://github.com/mjoon31/ham-pocha/issues/6">#6</a> | <a href="https://github.com/mjoon31/ham-pocha/wiki/AI-Feedback-Cases">수정 사례</a></td></tr>
+<tr><td>정식 서비스</td><td>포차 실내 설비 사이 끼임 수정, 안전 위치로 이동하는 긴급 탈출 추가. 코드 114 실기기 검증 및 업데이트 게시 완료</td><td><a href="https://github.com/mjoon31/ham-pocha/wiki/Validation-and-Status#정식-서비스-긴급-패치--코드-114">긴급 패치와 검증</a></td></tr>
 <tr><td>실내외 영업</td><td>공유 재고, 조리, 진열, 운반, 정산의 최신 동선 검증</td><td><a href="https://github.com/mjoon31/ham-pocha/issues/16">#16</a></td></tr>
 <tr><td>계정 전환</td><td>로그아웃, 게스트, Google 전환과 저장 복구</td><td><a href="https://github.com/mjoon31/ham-pocha/issues/13">#13</a></td></tr>
 <tr><td>성능</td><td>저장, 전환, UI의 긴 프레임과 최신 빌드 재측정</td><td><a href="https://github.com/mjoon31/ham-pocha/issues/11">#11</a></td></tr>
