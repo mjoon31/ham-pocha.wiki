@@ -1,6 +1,6 @@
 <p align="center"><img src="https://mjoon31.github.io/mjoon31/assets/media/ham-pocha/app-icon.png" width="150" height="150" alt="햄포차 앱 아이콘"></p>
 
-<a href="https://github.com/mjoon31/ham-pocha/wiki/Home"><img src="https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/navigation/ham-Home-top-096a9422.svg" alt="홈"></a> | <a href="https://github.com/mjoon31/ham-pocha/wiki/Contents"><img src="https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/navigation/ham-Contents-top-810f1268.svg" alt="전체 목차"></a>
+<a href="https://github.com/mjoon31/ham-pocha/wiki/Home"><img src="https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/navigation/ham-Home-top-096a9422.svg" alt="홈"></a> <sup>|</sup> <a href="https://github.com/mjoon31/ham-pocha/wiki/Contents"><img src="https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/navigation/ham-Contents-top-810f1268.svg" alt="전체 목차"></a>
 
 # 전체 목차
 
