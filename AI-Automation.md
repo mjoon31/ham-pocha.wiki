@@ -8,9 +8,9 @@
 
 <p><br></p>
 
-## 해결하려던 문제
-
 <p><br></p>
+
+## 해결하려던 문제
 
 개발은 비공개 프로젝트에서 진행하면서 공개 저장소에는 승인한 코드와 개발 기록만 보여줘야 했습니다. 파일을 수동 복사하면 기여 기록과 커밋 단위가 달라지거나, 내부 자료가 섞이거나, 반복 실행으로 이력이 중복될 수 있습니다.
 
@@ -18,9 +18,9 @@
 
 <p><br></p>
 
-## 처리 흐름
-
 <p><br></p>
+
+## 처리 흐름
 
 ~~~mermaid
 %%{init: {"flowchart": {"htmlLabels": false, "wrappingWidth": 340}}}%%
@@ -38,9 +38,9 @@ flowchart TD
 
 <p><br></p>
 
-## 자동화에 넣은 경계
-
 <p><br></p>
+
+## 자동화에 넣은 경계
 
 <table>
 <thead><tr><th>처리</th><th>의도</th></tr></thead>
@@ -58,9 +58,9 @@ flowchart TD
 
 <p><br></p>
 
-## 실제 실패에서 보완한 점
-
 <p><br></p>
+
+## 실제 실패에서 보완한 점
 
 첫 원격 실행에서는 격리 테스트가 통과했지만 저장소 메타데이터 요청이 404로 실패했습니다. 원인은 저장소 주소 끝의 불필요한 슬래시였습니다. AI가 URL 생성 경로를 고치고 정확한 요청 주소를 검사하는 회귀 항목을 추가했습니다.
 
@@ -70,9 +70,9 @@ flowchart TD
 
 <p><br></p>
 
-## 결과 확인
-
 <p><br></p>
+
+## 결과 확인
 
 [공개 dev 커밋](https://github.com/mjoon31/ham-pocha/commits/dev/) | [공개 이슈](https://github.com/mjoon31/ham-pocha/issues) | [동기화 절차 문서](https://github.com/mjoon31/ham-pocha/blob/dev/Docs/Git/Public_Sync_Workflow.md)
 
