@@ -6,7 +6,11 @@
 
 2026.12.13 기준 | **1.1.1 (114) 긴급 패치 업데이트 게시 완료** | **[실기기 검증완료]** (개발자 확인)
 
+<p><br></p>
+
 ## 정식 서비스 긴급 패치 | 코드 114
+
+<p><br></p>
 
 첫 정식 출시 버전에서 냉장고와 음식 보관대 사이에 플레이어가 끼이는 문제가 제보됐습니다. 틈을 막고 기존 설비 앞 통로를 확보했습니다. 설정의 분홍색 **긴급 탈출** 버튼을 누르면 현재 지역의 안전한 위치로 이동하고 도착 위치를 저장합니다. 이전 저장에서 끼인 채로 불러오는 경우의 복구도 확인했습니다.
 
@@ -18,17 +22,29 @@
 
 [Google Play](https://play.google.com/store/apps/details?id=com.mjoon31.hampocha&hl=ko&gl=KR)
 
+<p><br></p>
+
 ## 첫 정식 출시 | 코드 113
+
+<p><br></p>
 
 2026.12.12 Google Play 정식 출시 | **1.1.1 (113)** | Play 설치본 실기기 검수 완료(개발자 확인)
 
 [코드 113 Android 실기기 검수표](https://github.com/mjoon31/ham-pocha/blob/main/Docs/Test/Android_Test_Plan.md#최신-조리-수정-실기기-검수)
 
+<p><br></p>
+
 ## 결과를 읽는 방법
+
+<p><br></p>
 
 각 행의 날짜와 빌드는 그때 검사한 범위를 가리킵니다. 12월 Editor 결과와 11월 Android 관찰은 실행 환경이 다릅니다.
 
+<p><br></p>
+
 ## 11월 작업본의 검사
+
+<p><br></p>
 
 <table>
 <thead><tr><th width="110">기록일</th><th>대상, 환경</th><th>기록된 결과</th><th>남은 범위</th><th>근거</th></tr></thead>
@@ -44,7 +60,11 @@
 
 11월 21일 마감, 야외 예약 검증에서는 결산 화면 누락을 재현하고, 수정 후 편집 모드에서 결산 표시와 예약, 재고 경계를 확인했습니다. [첫 영업일의 검증 범위](First-Business-Day)
 
+<p><br></p>
+
 ## 11월 23~24일 Android 검증 범위
+
+<p><br></p>
 
 <table>
 <thead><tr><th width="148">빌드</th><th>확인한 범위</th><th>근거</th></tr></thead>
@@ -56,14 +76,22 @@
 
 code37에서는 야시장을 임시 해금한 상태로 조리, 구매, 마감 결산을 시험했습니다.
 
+<p><br></p>
+
 ## 12월 2일 공개된 후속 검사
+
+<p><br></p>
 
 | 환경 | 대상과 확인 결과 | 남은 범위 | 근거 |
 | --- | --- | --- | --- |
 | Unity Editor, 합성 저장 | 수급과 성장 경계, 피로, v19/v20 저장 호환 검사 통과 | 장기 Play, 실계정, 광고 SDK, Android | [밸런스 검수 #20](https://github.com/mjoon31/ham-pocha/issues/20) |
 | Unity Editor, Roslyn | 전처리 4개 구성 비교, 재컴파일과 도메인 리로드, Console 오류 0건 | 실제 도구 조작, Play, Android | [코드 정리 검사 #21](https://github.com/mjoon31/ham-pocha/issues/21) |
 
+<p><br></p>
+
 ## 이전 개발자 검수 이력
+
+<p><br></p>
 
 <table>
 <thead><tr><th>확인된 이력</th><th>공개 기록</th><th>현재 해석</th></tr></thead>

@@ -5,13 +5,22 @@
 > AI 협업과 개발 자동화
 
 허용한 파일과 커밋만 공개 브랜치로 전달하는 과정을 자동화했습니다.
+
+<p><br></p>
+
 ## 해결하려던 문제
+
+<p><br></p>
 
 개발은 비공개 프로젝트에서 진행하면서 공개 저장소에는 승인한 코드와 개발 기록만 보여줘야 했습니다. 파일을 수동 복사하면 기여 기록과 커밋 단위가 달라지거나, 내부 자료가 섞이거나, 반복 실행으로 이력이 중복될 수 있습니다.
 
 개발자가 공개 범위와 원본 기록 보존 방식을 결정하고, AI가 Git, Node.js 기반 동기화와 GitHub Actions 연동, 격리 테스트를 구현, 보완했습니다.
 
+<p><br></p>
+
 ## 처리 흐름
+
+<p><br></p>
 
 ~~~mermaid
 %%{init: {"flowchart": {"htmlLabels": false, "wrappingWidth": 340}}}%%
@@ -27,7 +36,11 @@ flowchart TD
     I --> J["공개 PR, main 연동"]
 ~~~
 
+<p><br></p>
+
 ## 자동화에 넣은 경계
+
+<p><br></p>
 
 <table>
 <thead><tr><th>처리</th><th>의도</th></tr></thead>
@@ -43,7 +56,11 @@ flowchart TD
 
 같은 논리적 변경도 공개 대상 파일과 부모 이력이 달라 원본, 공개 커밋 SHA는 다를 수 있습니다. 자동화는 원본 PR을 대신 승인, 병합하거나 빌드를 배포하는 역할까지 포함하지 않습니다.
 
+<p><br></p>
+
 ## 실제 실패에서 보완한 점
+
+<p><br></p>
 
 첫 원격 실행에서는 격리 테스트가 통과했지만 저장소 메타데이터 요청이 404로 실패했습니다. 원인은 저장소 주소 끝의 불필요한 슬래시였습니다. AI가 URL 생성 경로를 고치고 정확한 요청 주소를 검사하는 회귀 항목을 추가했습니다.
 
@@ -51,7 +68,11 @@ flowchart TD
 
 2026년 11월 6일 URL 수정 후 격리 검사 21개가 통과했습니다. 현재 공개 dev에는 실제 동기화된 커밋과 개발 이슈가 존재합니다.
 
+<p><br></p>
+
 ## 결과 확인
+
+<p><br></p>
 
 [공개 dev 커밋](https://github.com/mjoon31/ham-pocha/commits/dev/) | [공개 이슈](https://github.com/mjoon31/ham-pocha/issues) | [동기화 절차 문서](https://github.com/mjoon31/ham-pocha/blob/dev/Docs/Git/Public_Sync_Workflow.md)
 

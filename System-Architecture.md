@@ -5,7 +5,12 @@
 > 개발 및 아키텍처
 
 포차를 나간 동안에도 조리와 손님 행동이 이어져야 합니다. 공통 상태를 Main에 남기고 지역을 별도 씬으로 관리합니다.
+
+<p><br></p>
+
 ## 시작과 지역 전환
+
+<p><br></p>
 
 Title의 준비, 로그인, Main의 공통 시스템, 각 지역의 플레이 공간을 나눕니다. Main을 유지한 채 지역 씬을 추가 로드하고, 지역 식별과 도착점은 SceneRegion에서 제공합니다.
 
@@ -21,7 +26,11 @@ flowchart TD
     F --> H["Village와 PochaInterior<br/>동시 영업"]
 ~~~
 
+<p><br></p>
+
 ## 책임 분리
+
+<p><br></p>
 
 <table>
 <thead><tr><th>영역</th><th>주요 구성</th><th>책임</th></tr></thead>
@@ -35,13 +44,21 @@ flowchart TD
 </tbody>
 </table>
 
+<p><br></p>
+
 ## 실내외 전환을 별도로 다루는 이유
+
+<p><br></p>
 
 일반 지역 전환은 이전 지역 루트를 끄지만, 영업 공간 전환에서 같은 방식을 쓰면 화면 밖의 주문, 조리가 정지할 수 있습니다. Village에 PochaInterior를 추가 로드하고, 두 공간 사이에서는 카메라, 오디오 리스너, 조작 대상을 전환합니다.
 
 한 번에 한 카메라와 리스너를 사용하고, 조작하지 않는 캐릭터의 이동을 멈춥니다. 조리와 손님 행동은 계속 진행하며 실내외 재고와 운반 상태는 공통 영업 상태에서 관리합니다.
 
+<p><br></p>
+
 ## 공개 코드로 볼 수 있는 부분
+
+<p><br></p>
 
 [시작 연결](https://github.com/mjoon31/ham-pocha/blob/dev/Assets/02_Scripts/Core/MainSceneLoader.cs) | [지역 식별, 도착점](https://github.com/mjoon31/ham-pocha/blob/dev/Assets/02_Scripts/Core/SceneRegion.cs) | [전환 표시](https://github.com/mjoon31/ham-pocha/blob/dev/Assets/02_Scripts/UI/SceneTransitionFade.cs)
 

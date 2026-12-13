@@ -21,7 +21,11 @@ flowchart TD
     Session --> Sales
 ~~~
 
+<p><br></p>
+
 ## 시작과 지역 이동
+
+<p><br></p>
 
 | 클래스 | 연결 지점 |
 | --- | --- |
@@ -30,7 +34,11 @@ flowchart TD
 | [SceneRegion](https://github.com/mjoon31/ham-pocha/blob/dev/Assets/02_Scripts/Core/SceneRegion.cs) | 지역 식별과 입장 위치를 연결합니다. 같은 지역에도 출발한 방향에 따라 다른 도착점을 지정할 수 있습니다. |
 | [SceneTransitionFade](https://github.com/mjoon31/ham-pocha/blob/dev/Assets/02_Scripts/UI/SceneTransitionFade.cs) | 지역 전환 중 암전과 입력 차단을 담당합니다. 전환의 표시 상태와 지역 활성화는 각각 담당 컴포넌트가 관리합니다. |
 
+<p><br></p>
+
 ## 첫 영업일의 상태
+
+<p><br></p>
 
 | 클래스 | 책임과 다음 연결 |
 | --- | --- |

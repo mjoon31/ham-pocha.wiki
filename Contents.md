@@ -1,10 +1,12 @@
 <p align="center"><img src="https://mjoon31.github.io/mjoon31/assets/media/ham-pocha/app-icon.png" width="150" height="150" alt="햄포차 앱 아이콘"></p>
 
-<a href="https://github.com/mjoon31/ham-pocha/wiki/Home"><img src="https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/navigation/ham-Home-top-096a9422.svg" alt="홈"></a> <sup>|</sup> <a href="https://github.com/mjoon31/ham-pocha/wiki/Contents"><img src="https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/navigation/ham-Contents-top-810f1268.svg" alt="전체 목차"></a>
+<a href="https://github.com/mjoon31/ham-pocha/wiki/Home"><img src="https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/navigation/ham-Home-top-096a9422.svg" alt="홈"></a><img src="https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/navigation/divider-22.svg" width="13" height="22" alt=""><a href="https://github.com/mjoon31/ham-pocha/wiki/Contents"><img src="https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/navigation/ham-Contents-top-810f1268.svg" alt="전체 목차"></a>
 
 # 전체 목차
 
 ## 게임 기획
+
+<p><br></p>
 
 <p><a href="https://github.com/mjoon31/ham-pocha/wiki/Game-Overview"><img src="https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/navigation/ham-Game-Overview-main-4cb1d151.svg" alt="게임 개요"></a><br>
 　숲에서 재료를 모아 포차를 운영하는 게임의 주요 콘텐츠입니다.</p>
@@ -19,7 +21,11 @@
 　음식별 재료와 조리 시간, 판매가를 관리하는 데이터 구성입니다.</p>
 
 
+<p><br></p>
+
 ## 개발 및 아키텍처
+
+<p><br></p>
 
 <p><a href="https://github.com/mjoon31/ham-pocha/wiki/System-Architecture"><img src="https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/navigation/ham-System-Architecture-main-b70fff73.svg" alt="시스템 아키텍처"></a><br>
 　공통 상태를 유지하는 Main 씬과 지역 씬의 연결 구조입니다.</p>
@@ -37,7 +43,11 @@
 　진행 저장과 계정 전환, 클라우드 복원에 사용하는 구조입니다.</p>
 
 
+<p><br></p>
+
 ## 아트 및 에셋
+
+<p><br></p>
 
 <p><a href="https://github.com/mjoon31/ham-pocha/wiki/Art-and-UI"><img src="https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/navigation/ham-Art-and-UI-main-edd12660.svg" alt="아트와 UI"></a><br>
 　계절별 색과 카툰 표현, 영업 HUD와 미니맵 구성을 설명합니다.</p>
@@ -46,7 +56,11 @@
 　캐릭터 동작과 상황별 효과음, 동작 미리보기 도구를 소개합니다.</p>
 
 
+<p><br></p>
+
 ## AI 협업과 개발 자동화
+
+<p><br></p>
 
 <p><a href="https://github.com/mjoon31/ham-pocha/wiki/AI-Collaboration"><img src="https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/navigation/ham-AI-Collaboration-main-475ac8e6.svg" alt="AI 협업 과정과 주요 사례"></a><br>
 　공개 동기화, 에디터 도구, 대화 배분을 개선한 사례입니다.</p>
@@ -67,7 +81,11 @@
 　저장 복원, 미니맵 초기화, 원격 동기화 오류의 수정 사례입니다.</p>
 
 
+<p><br></p>
+
 ## 진행 현황
+
+<p><br></p>
 
 <p><a href="https://github.com/mjoon31/ham-pocha/wiki/Validation-and-Status"><img src="https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/navigation/ham-Validation-and-Status-main-af811312.svg" alt="확인된 검증 결과"></a><br>
 　빌드별 검사 환경과 결과, 관련 기록을 정리했습니다.</p>

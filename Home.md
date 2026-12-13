@@ -16,7 +16,11 @@ Unity 2022.3.62f3 | C# | URP | Android | 싱글 플레이
 
 ---
 
+<p><br></p>
+
 ## 처음 읽는 순서
+
+<p><br></p>
 
 <p><a href="https://github.com/mjoon31/ham-pocha/wiki/First-Business-Day"><img src="https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/navigation/ham-First-Business-Day-main-edf08850.svg" alt="첫 영업일: 채집부터 결산까지"></a><br>
 　첫날 안내부터 채집, 입고, 조리, 결산까지 화면과 코드로 따라갑니다.</p>
@@ -28,7 +32,11 @@ Unity 2022.3.62f3 | C# | URP | Android | 싱글 플레이
 　빌드별 검사 환경과 결과, 관련 기록을 정리했습니다.</p>
 
 
+<p><br></p>
+
 ## 프로젝트 소개
+
+<p><br></p>
 
 햄포차는 햄스터가 숲에서 재료를 모아, 마을의 포차를 운영하는 캐주얼 경영 시뮬레이션 게임입니다.  
 성장하면 야외 꼬치 영업과 새로운 숲을 열고, 집의 가구도 직접 배치할 수 있습니다.
@@ -38,7 +46,11 @@ Unity 2022.3.62f3 | C# | URP | Android | 싱글 플레이
 
 > **2026.12.12 Google Play 정식 출시** | [검증 현황](Validation-and-Status)
 
+<p><br></p>
+
 ## 한눈에 보는 플레이
+
+<p><br></p>
 
 ~~~mermaid
 %%{init: {"flowchart": {"htmlLabels": false, "wrappingWidth": 340}}}%%
@@ -51,7 +63,11 @@ flowchart LR
 ~~~
 
 
+<p><br></p>
+
 ## AI를 활용한 작업
+
+<p><br></p>
 
 - **방향을 정하는 과정:** 조사 결과와 대안을 정리하고, 개발자가 선택한 규칙을 기획, 구현, 검증에 연결합니다.
 - **반복 작업을 줄이는 도구:** 저장 ID 부여, 프리팹 격자 배치, 조리 데이터 연결 검사, 모션 미리보기를 프로젝트 도구로 관리합니다.
