@@ -12,6 +12,8 @@
 
 ## 어떤 게임인가요?
 
+<div><br></div>
+
 햄포차는 햄스터가 계절 숲에서 모은 재료로 마을의 작은 포차를 운영하는 경영 게임입니다.
 
 <table>
@@ -34,6 +36,8 @@
 
 ## 숲에서 포차까지, 햄스터의 하루
 
+<div><br></div>
+
 낮에는 숲에서 장사에 쓸 재료를 모읍니다. 숲마다 나는 재료가 달라 그날 만들 음식에 따라 갈 곳도 달라집니다. 밤이 되면 몬스터가 쫓아오기 때문에 재료를 더 모을지, 마을로 돌아갈지 정해야 합니다.
 
 포차를 열면 손님 머리 위의 느낌표를 보고 주문을 받습니다. 접수한 메뉴와 남은 시간은 손님 머리 위에 표시됩니다. 조리대에서 메뉴를 고르면 화구 위에 필요한 재료와 수량이 떠서, 주문이 겹쳐도 손님과 조리대를 보며 어느 접시를 먼저 낼지 정할 수 있습니다.
@@ -46,6 +50,8 @@
 
 ## 개발기획서 PDF
 
+<div><br></div>
+
 [미리보기](https://github.com/mjoon31/mjoon31/blob/main/docs/assets/resources/ham-pocha/game-design.pdf) | [다운로드](https://raw.githubusercontent.com/mjoon31/mjoon31/main/docs/assets/resources/ham-pocha/game-design.pdf)
 
 핵심 플레이와 운영 규칙, 첫 버전 제작 범위와 순서, 출시 후 개발 계획을 정리한 기획서입니다.
@@ -56,6 +62,8 @@
 
 ## 포트폴리오 자료
 
+<div><br></div>
+
 [햄포차 상세페이지의 프로젝트 자료](https://mjoon31.github.io/mjoon31/projects/ham-pocha/#resources)에서 소개문서, 기획서, 기술개발문서, 데이터테이블 PDF를 볼 수 있습니다.
 
 <p><br></p>
@@ -63,6 +71,8 @@
 <p><br></p>
 
 ## 이어서 보기
+
+<div><br></div>
 
 [코어 루프와 영업](Core-Loop-and-Business) | [월드와 성장](World-and-Progression) | [AI 협업 과정](AI-Workflow)
 

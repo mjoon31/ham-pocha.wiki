@@ -10,6 +10,8 @@
 
 ## 화면으로 보는 첫 영업일
 
+<div><br></div>
+
 <table>
 <tr>
 <td><a href="https://mjoon31.github.io/mjoon31/assets/media/ham-pocha/04-forest-harvest.png"><img src="https://mjoon31.github.io/mjoon31/assets/media/ham-pocha/04-forest-harvest.png" width="100%" alt="숲에서 당근 채집"></a><br>숲에서 당근을 캐 가방에 담습니다.</td>
@@ -39,6 +41,8 @@
 
 ## 경계에서 확인한 결과
 
+<div><br></div>
+
 - **마감 화면:** 원형 선택창이 열린 채 자정이 되면 결산이 생성돼도 화면이 열리지 않는 증상을 재현했습니다. 수정 후 Unity 편집 모드에서 수동, 자동 마감과 판매 0/1건의 결산을 확인했습니다. 결산을 닫은 뒤 중복 표시나 추가 보상이 발생하지 않았습니다.
 - **야외 예약:** Unity 편집 모드에서 예약마다 재료를 한 번 차감하고, 화로별 한도, 재고 부족, 저장 복원, 마감 환불을 확인했습니다. 완성 진열은 다음 영업으로 이월합니다.
 - **통합 검수:** 빌드별 검사 환경과 결과는 [검증 현황](Validation-and-Status)에 정리했습니다.
@@ -48,6 +52,8 @@
 <p><br></p>
 
 ## 공개 구조도와 검증 기록
+
+<div><br></div>
 
 - [첫 영업일 구조도](https://github.com/mjoon31/ham-pocha/blob/dev/Docs/Architecture/Scene_Flow.md#첫-영업일의-게임-진행)에서 지역 전환과 영업 상태를 연결하는 컴포넌트를 확인할 수 있습니다.
 - [첫 영업일 흐름과 튜토리얼 생략 검증](https://github.com/mjoon31/ham-pocha/blob/dev/Docs/Test/Logs/2026-11-23_first-day-flow.md)은 Editor에서 확인한 개점, 결산, 생략 조건을 기록합니다.

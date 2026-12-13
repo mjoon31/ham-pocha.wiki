@@ -27,6 +27,8 @@ flowchart TD
 
 ## 시작과 지역 이동
 
+<div><br></div>
+
 | 클래스 | 연결 지점 |
 | --- | --- |
 | [MainSceneLoader](https://github.com/mjoon31/ham-pocha/blob/dev/Assets/02_Scripts/Core/MainSceneLoader.cs) | Main에서 첫날 안내와 포차 연결을 준비합니다. 처음 시작하면 기본 지역을 요청하고, 이어하기에서는 저장 복원 단계에 첫 지역 선택을 맡깁니다. |
@@ -39,6 +41,8 @@ flowchart TD
 <p><br></p>
 
 ## 첫 영업일의 상태
+
+<div><br></div>
 
 | 클래스 | 책임과 다음 연결 |
 | --- | --- |

@@ -6,6 +6,8 @@
 
 ## 게임 기획
 
+<div><br></div>
+
 <p><a href="https://github.com/mjoon31/ham-pocha/wiki/Game-Overview"><img src="https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/navigation/ham-Game-Overview-main-4cb1d151.svg" alt="게임 개요"></a><br>
 　숲에서 재료를 모아 포차를 운영하는 게임의 주요 콘텐츠입니다.</p>
 
@@ -24,6 +26,8 @@
 <p><br></p>
 
 ## 개발 및 아키텍처
+
+<div><br></div>
 
 <p><a href="https://github.com/mjoon31/ham-pocha/wiki/System-Architecture"><img src="https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/navigation/ham-System-Architecture-main-b70fff73.svg" alt="시스템 아키텍처"></a><br>
 　공통 상태를 유지하는 Main 씬과 지역 씬의 연결 구조입니다.</p>
@@ -47,6 +51,8 @@
 
 ## 아트 및 에셋
 
+<div><br></div>
+
 <p><a href="https://github.com/mjoon31/ham-pocha/wiki/Art-and-UI"><img src="https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/navigation/ham-Art-and-UI-main-edd12660.svg" alt="아트와 UI"></a><br>
 　계절별 색과 카툰 표현, 영업 HUD와 미니맵 구성을 설명합니다.</p>
 
@@ -59,6 +65,8 @@
 <p><br></p>
 
 ## AI 협업과 개발 자동화
+
+<div><br></div>
 
 <p><a href="https://github.com/mjoon31/ham-pocha/wiki/AI-Collaboration"><img src="https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/navigation/ham-AI-Collaboration-main-475ac8e6.svg" alt="AI 협업 과정과 주요 사례"></a><br>
 　공개 동기화, 에디터 도구, 대화 배분을 개선한 사례입니다.</p>
@@ -84,6 +92,8 @@
 <p><br></p>
 
 ## 진행 현황
+
+<div><br></div>
 
 <p><a href="https://github.com/mjoon31/ham-pocha/wiki/Validation-and-Status"><img src="https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/navigation/ham-Validation-and-Status-main-af811312.svg" alt="확인된 검증 결과"></a><br>
 　빌드별 검사 환경과 결과, 관련 기록을 정리했습니다.</p>

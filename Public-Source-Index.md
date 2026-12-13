@@ -10,6 +10,8 @@
 
 ## 공개 dev에서 열람할 수 있는 파일
 
+<div><br></div>
+
 | 역할 | 원문 |
 | --- | --- |
 | 시작과 씬 전환 | [MainSceneLoader](https://github.com/mjoon31/ham-pocha/blob/dev/Assets/02_Scripts/Core/MainSceneLoader.cs) &#124; [SceneRegion](https://github.com/mjoon31/ham-pocha/blob/dev/Assets/02_Scripts/Core/SceneRegion.cs) &#124; [SceneTransitionFade](https://github.com/mjoon31/ham-pocha/blob/dev/Assets/02_Scripts/UI/SceneTransitionFade.cs) &#124; [씬 흐름 문서](https://github.com/mjoon31/ham-pocha/blob/dev/Docs/Architecture/Scene_Flow.md) |
@@ -23,6 +25,8 @@
 <p><br></p>
 
 ## 첫 영업일 공개 코드
+
+<div><br></div>
 
 2026.11.21에는 공개 승인 단계였으며, 현재 아래 파일을 공개 dev에서 읽을 수 있습니다.
 
