@@ -1,4 +1,4 @@
-<a href="https://github.com/mjoon31/ham-pocha/wiki/Home"><img src="https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/navigation/ham-Home-top-096a9422.svg" alt="홈"></a> <a href="https://github.com/mjoon31/ham-pocha/wiki/Contents"><img src="https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/navigation/ham-Contents-top-810f1268.svg" alt="전체 목차"></a>
+<a href="https://github.com/mjoon31/ham-pocha/wiki/Home"><img src="https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/navigation/ham-Home-top-096a9422.svg" alt="홈"></a> | <a href="https://github.com/mjoon31/ham-pocha/wiki/Contents"><img src="https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/navigation/ham-Contents-top-810f1268.svg" alt="전체 목차"></a>
 
 <details open>
 <summary><strong>게임 기획</strong></summary>
