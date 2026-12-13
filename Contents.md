@@ -12,7 +12,7 @@
 　숲에서 재료를 모아 포차를 운영하는 게임의 주요 콘텐츠입니다.</p>
 
 <p><a href="https://github.com/mjoon31/ham-pocha/wiki/Core-Loop-and-Business"><img src="https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/navigation/ham-Core-Loop-and-Business-main-105a2491.svg" alt="코어 루프와 영업"></a><br>
-　채집과 입고부터 실내 조리·서빙, 야시장 판매와 마감까지 이어지는 흐름입니다.</p>
+　채집과 입고부터 실내 조리와 서빙, 야시장 판매와 마감까지 이어지는 흐름입니다.</p>
 
 <p><a href="https://github.com/mjoon31/ham-pocha/wiki/World-and-Progression"><img src="https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/navigation/ham-World-and-Progression-main-ee256a76.svg" alt="월드와 성장"></a><br>
 　계절 숲의 재료와 해금 조건, 주민의 하루와 집 꾸미기를 설명합니다.</p>
