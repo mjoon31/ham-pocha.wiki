@@ -86,6 +86,9 @@
 <p><a href="https://github.com/mjoon31/ham-pocha/wiki/AI-Feedback-Cases"><img src="https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/navigation/ham-AI-Feedback-Cases-main-d056ab47.svg" alt="AI 피드백과 수정 사례"></a><br>
 　저장 복원, 미니맵 초기화, 원격 동기화 오류의 수정 사례입니다.</p>
 
+<p><a href="https://github.com/mjoon31/ham-pocha/wiki/Tree-Shadow-Fix"><img src="https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/navigation/Tree-Shadow-Fix-main.svg" alt="나무 그림자 수정 사례"></a><br>
+　나무 그림자를 복구하면서 몬스터와 풀의 그림자까지 달라진 원인과 해결 과정입니다.</p>
+
 
 <p><br></p>
 

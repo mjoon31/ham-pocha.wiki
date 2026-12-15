@@ -8,6 +8,8 @@
 
 [직원과 플레이어의 조리 작업 충돌 해결](https://github.com/mjoon31/ham-pocha/wiki/Staff-Cooking-Conflict)에서는 같은 주문에 직원과 플레이어가 개입할 때의 처리 기준과 저장 재검증 결과를 확인할 수 있습니다.
 
+[나무 그림자 수정 사례](https://github.com/mjoon31/ham-pocha/wiki/Tree-Shadow-Fix)에서는 나무 그림자를 복구하면서 몬스터와 풀의 그림자도 달라진 이유를 확인할 수 있습니다.
+
 <p><br></p>
 
 <p><br></p>

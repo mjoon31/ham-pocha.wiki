@@ -42,6 +42,7 @@
 <a href="https://github.com/mjoon31/ham-pocha/wiki/AI-Editor-Tools"><img src="https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/navigation/ham-AI-Editor-Tools-side-e5ab54d4.svg" alt="에디터 도구"></a><br>
 <a href="https://github.com/mjoon31/ham-pocha/wiki/AI-Automation"><img src="https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/navigation/ham-AI-Automation-side-8bfc0f9c.svg" alt="공개 동기화"></a><br>
 <a href="https://github.com/mjoon31/ham-pocha/wiki/AI-Feedback-Cases"><img src="https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/navigation/ham-AI-Feedback-Cases-side-d1a0a078.svg" alt="피드백과 수정"></a><br>
+<a href="https://github.com/mjoon31/ham-pocha/wiki/Tree-Shadow-Fix"><img src="https://raw.githubusercontent.com/wiki/mjoon31/ham-pocha/images/navigation/Tree-Shadow-Fix-side.svg" alt="나무 그림자 수정"></a><br>
 
 </details>
 
